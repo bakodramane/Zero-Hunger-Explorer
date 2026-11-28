@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "themes": [
+    {
+      "theme_id": "chronic_hunger",
+      "priority": "P0",
+      "status": "active",
+      "order": 1,
+      "icon": "wheat",
+      "accent_color": "#b45309",
+      "default_indicator_id": "pou_3yr_pct",
+      "labels": {
+        "en": "Chronic Hunger (SDG 2.1.1)",
+        "fr": "Faim chronique (ODD 2.1.1)"
+      },
+      "description": {
+        "en": "Habitual dietary energy inadequacy estimated at population level via the Prevalence of Undernourishment (PoU).",
+        "fr": "Insuffisance habituelle d'apport énergétique alimentaire estimée au niveau de la population via la prévalence de la sous-alimentation (PoU)."
+      }
+    },
+    {
+      "theme_id": "food_insecurity_fies",
+      "priority": "P0",
+      "status": "active",
+      "order": 2,
+      "icon": "scale",
+      "accent_color": "#0f766e",
+      "default_indicator_id": "fies_mod_sev_3yr_pct",
+      "labels": {
+        "en": "Food Insecurity Experience (FIES, SDG 2.1.2)",
+        "fr": "Insécurité alimentaire vécue (FIES, ODD 2.1.2)"
+      },
+      "description": {
+        "en": "Experience-based constrained access to adequate food, distinguishing moderate-or-severe from severe food insecurity.",
+        "fr": "Accès restreint à une alimentation adéquate fondé sur l'expérience, distinguant l'insécurité alimentaire modérée ou grave de l'insécurité grave."
+      }
+    },
+    {
+      "theme_id": "healthy_diet_affordability",
+      "priority": "P0",
+      "status": "active",
+      "order": 3,
+      "icon": "basket",
+      "accent_color": "#1d4ed8",
+      "default_indicator_id": "coahd_unaffordability_pct",
+      "labels": {
+        "en": "Healthy Diet Affordability (CoAHD)",
+        "fr": "Coût et accessibilité économique d'une alimentation saine"
+      },
+      "description": {
+        "en": "Least-cost healthy diet benchmark (PPP international dollars/person/day) and share of people unable to afford it.",
+        "fr": "Coût minimal d'une alimentation saine (dollars internationaux PPA/personne/jour) et part de la population incapable d'y accéder."
+      }
+    },
+    {
+      "theme_id": "child_nutrition",
+      "priority": "P0",
+      "status": "active",
+      "order": 4,
+      "icon": "child",
+      "accent_color": "#6d28d9",
+      "default_indicator_id": "jme_stunting_u5_pct",
+      "labels": {
+        "en": "Child Nutrition & SDG 2.2 (JME)",
+        "fr": "Nutrition infantile et ODD 2.2 (JME)"
+      },
+      "description": {
+        "en": "Official UNICEF/WHO/World Bank Joint Child Malnutrition Estimates for children under 5: stunting, wasting, severe wasting, and overweight.",
+        "fr": "Estimations conjointes UNICEF/OMS/Banque mondiale sur la malnutrition des enfants de moins de 5 ans : retard de croissance, émaciation et surpoids."
+      }
+    },
+    {
+      "theme_id": "food_availability_context",
+      "priority": "P1",
+      "status": "active",
+      "order": 5,
+      "icon": "supply",
+      "accent_color": "#3f6212",
+      "default_indicator_id": "des_adequacy_3yr_pct",
+      "labels": {
+        "en": "Food Supply & Context",
+        "fr": "Disponibilité alimentaire et contexte"
+      },
+      "description": {
+        "en": "Apparent dietary energy supply, cereal import dependency, and national Food CPI inflation context (not individual intake or causal proof).",
+        "fr": "Disponibilité énergétique alimentaire apparente, dépendance aux importations céréalières et inflation alimentaire (IPC alimentaire)."
+      }
+    },
+    {
+      "theme_id": "acute_food_insecurity",
+      "priority": "P1",
+      "status": "auth_required",
+      "order": 6,
+      "icon": "alert",
+      "accent_color": "#b91c1c",
+      "default_indicator_id": "ipc_acute_phase",
+      "labels": {
+        "en": "Acute Food Insecurity (IPC / CH)",
+        "fr": "Insécurité alimentaire aiguë (IPC / CH)"
+      },
+      "description": {
+        "en": "Separate crisis-analysis domain requiring authorised IPC/CH API access. Current build provides methodology, official phase scale, and source links without fabricated data.",
+        "fr": "Domaine distinct d'analyse de crise nécessitant un accès API IPC/CH autorisé. La version actuelle présente la méthodologie et les liens officiels sans données fabriquées."
+      }
+    }
+  ]
+}
