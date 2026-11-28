@@ -8,9 +8,9 @@
 
 | Phase | Description | Status | Commit SHA | Verification Notes |
 |---|---|---|---|---|
-| 0 | Repo assessment, source discovery, registries, core docs | `in_progress` | Pending commit | Live FAOSTAT (`FS`, `CAHD`, `CP`) & UNICEF SDMX JME endpoints verified; IPC API confirmed HTTP 401 without token |
-| 1 | Real-data ingestion, harmonisation, validation, browser assets | `pending` | — | — |
-| 2 | Map-first atlas UI, PoU & FIES vertical slice | `pending` | — | — |
+| 0 | Repo assessment, source discovery, registries, core docs | `done` | `0315289` | Verified remote SHA `0315289f2c4993e92eddba074f29cbcfbe0fc82e` |
+| 1 | Real-data ingestion, harmonisation, validation, browser assets | `done` | Pending commit | 53,013 canonical rows, 15 indicators, 13/13 validation gates PASS, 23/23 raw reconciliations PASS, 7/7 pytest PASS |
+| 2 | Map-first atlas UI, PoU & FIES vertical slice | `in_progress` | — | — |
 | 3 | CoAHD, JME child nutrition, profiles, comparison, EN/FR, exports | `pending` | — | — |
 | 4 | Stories, SDG 2 tracker, scenario lab, IPC auth-gated module, a11y | `pending` | — | — |
 | 5 | Country observatory toolkit, CI workflows, institutional docs | `pending` | — | — |

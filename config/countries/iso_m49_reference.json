@@ -1,0 +1,2777 @@
+{
+  "schema_version": "1.0.0",
+  "source": "world-atlas@2.0.2 (Natural Earth 110m) + i18n-iso-countries",
+  "disclaimer": "Boundaries are sourced from Natural Earth (public domain) for visualisation only and do not imply official endorsement or acceptance by the United Nations or FAO.",
+  "polygon_count": 173,
+  "countries": {
+    "100": {
+      "m49": "100",
+      "iso3": "BGR",
+      "iso2": "BG",
+      "name_en": "Bulgaria",
+      "name_fr": "Bulgarie",
+      "centroid": [
+        24.763,
+        42.844
+      ],
+      "has_geometry": true
+    },
+    "104": {
+      "m49": "104",
+      "iso3": "MMR",
+      "iso2": "MM",
+      "name_en": "Myanmar",
+      "name_fr": "Myanmar",
+      "centroid": [
+        97.11,
+        19.994
+      ],
+      "has_geometry": true
+    },
+    "108": {
+      "m49": "108",
+      "iso3": "BDI",
+      "iso2": "BI",
+      "name_en": "Burundi",
+      "name_fr": "Burundi",
+      "centroid": [
+        30.007,
+        -3.302
+      ],
+      "has_geometry": true
+    },
+    "112": {
+      "m49": "112",
+      "iso3": "BLR",
+      "iso2": "BY",
+      "name_en": "Belarus",
+      "name_fr": "Biélorussie",
+      "centroid": [
+        28.222,
+        53.311
+      ],
+      "has_geometry": true
+    },
+    "116": {
+      "m49": "116",
+      "iso3": "KHM",
+      "iso2": "KH",
+      "name_en": "Cambodia",
+      "name_fr": "Cambodge",
+      "centroid": [
+        105.04,
+        12.67
+      ],
+      "has_geometry": true
+    },
+    "120": {
+      "m49": "120",
+      "iso3": "CMR",
+      "iso2": "CM",
+      "name_en": "Cameroon",
+      "name_fr": "Cameroun",
+      "centroid": [
+        13.147,
+        6.807
+      ],
+      "has_geometry": true
+    },
+    "124": {
+      "m49": "124",
+      "iso3": "CAN",
+      "iso2": "CA",
+      "name_en": "Canada",
+      "name_fr": "Canada",
+      "centroid": [
+        -90.625,
+        56.43
+      ],
+      "has_geometry": true
+    },
+    "132": {
+      "m49": "132",
+      "iso3": "CPV",
+      "iso2": "CV",
+      "name_en": "Cape Verde",
+      "name_fr": "Cap-Vert",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "136": {
+      "m49": "136",
+      "iso3": "CYM",
+      "iso2": "KY",
+      "name_en": "Cayman Islands",
+      "name_fr": "Îles Caïmans",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "140": {
+      "m49": "140",
+      "iso3": "CAF",
+      "iso2": "CF",
+      "name_en": "Central African Republic",
+      "name_fr": "République Centrafricaine",
+      "centroid": [
+        20.594,
+        6.312
+      ],
+      "has_geometry": true
+    },
+    "144": {
+      "m49": "144",
+      "iso3": "LKA",
+      "iso2": "LK",
+      "name_en": "Sri Lanka",
+      "name_fr": "Sri Lanka",
+      "centroid": [
+        80.761,
+        7.644
+      ],
+      "has_geometry": true
+    },
+    "148": {
+      "m49": "148",
+      "iso3": "TCD",
+      "iso2": "TD",
+      "name_en": "Chad",
+      "name_fr": "Tchad",
+      "centroid": [
+        17.893,
+        12.88
+      ],
+      "has_geometry": true
+    },
+    "152": {
+      "m49": "152",
+      "iso3": "CHL",
+      "iso2": "CL",
+      "name_en": "Chile",
+      "name_fr": "Chili",
+      "centroid": [
+        -71.444,
+        -38.179
+      ],
+      "has_geometry": true
+    },
+    "156": {
+      "m49": "156",
+      "iso3": "CHN",
+      "iso2": "CN",
+      "name_en": "People's Republic of China",
+      "name_fr": "Chine",
+      "centroid": [
+        105.779,
+        37.285
+      ],
+      "has_geometry": true
+    },
+    "158": {
+      "m49": "158",
+      "iso3": "TWN",
+      "iso2": "TW",
+      "name_en": "Taiwan, Province of China",
+      "name_fr": "Taïwan",
+      "centroid": [
+        121.021,
+        23.795
+      ],
+      "has_geometry": true
+    },
+    "162": {
+      "m49": "162",
+      "iso3": "CXR",
+      "iso2": "CX",
+      "name_en": "Christmas Island",
+      "name_fr": "Île Christmas",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "166": {
+      "m49": "166",
+      "iso3": "CCK",
+      "iso2": "CC",
+      "name_en": "Cocos (Keeling) Islands",
+      "name_fr": "Îles Cocos",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "170": {
+      "m49": "170",
+      "iso3": "COL",
+      "iso2": "CO",
+      "name_en": "Colombia",
+      "name_fr": "Colombie",
+      "centroid": [
+        -72.711,
+        4.523
+      ],
+      "has_geometry": true
+    },
+    "174": {
+      "m49": "174",
+      "iso3": "COM",
+      "iso2": "KM",
+      "name_en": "Comoros",
+      "name_fr": "Comores",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "175": {
+      "m49": "175",
+      "iso3": "MYT",
+      "iso2": "YT",
+      "name_en": "Mayotte",
+      "name_fr": "Mayotte",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "178": {
+      "m49": "178",
+      "iso3": "COG",
+      "iso2": "CG",
+      "name_en": "Republic of the Congo",
+      "name_fr": "République du Congo",
+      "centroid": [
+        14.853,
+        -1.012
+      ],
+      "has_geometry": true
+    },
+    "180": {
+      "m49": "180",
+      "iso3": "COD",
+      "iso2": "CD",
+      "name_en": "Democratic Republic of the Congo",
+      "name_fr": "République démocratique du Congo",
+      "centroid": [
+        22.949,
+        -3.831
+      ],
+      "has_geometry": true
+    },
+    "184": {
+      "m49": "184",
+      "iso3": "COK",
+      "iso2": "CK",
+      "name_en": "Cook Islands",
+      "name_fr": "Îles Cook",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "188": {
+      "m49": "188",
+      "iso3": "CRI",
+      "iso2": "CR",
+      "name_en": "Costa Rica",
+      "name_fr": "Costa Rica",
+      "centroid": [
+        -84.208,
+        9.83
+      ],
+      "has_geometry": true
+    },
+    "191": {
+      "m49": "191",
+      "iso3": "HRV",
+      "iso2": "HR",
+      "name_en": "Croatia",
+      "name_fr": "Croatie",
+      "centroid": [
+        16.379,
+        44.863
+      ],
+      "has_geometry": true
+    },
+    "192": {
+      "m49": "192",
+      "iso3": "CUB",
+      "iso2": "CU",
+      "name_en": "Cuba",
+      "name_fr": "Cuba",
+      "centroid": [
+        -79.671,
+        21.687
+      ],
+      "has_geometry": true
+    },
+    "196": {
+      "m49": "196",
+      "iso3": "CYP",
+      "iso2": "CY",
+      "name_en": "Cyprus",
+      "name_fr": "Chypre",
+      "centroid": [
+        33.281,
+        35.016
+      ],
+      "has_geometry": true
+    },
+    "203": {
+      "m49": "203",
+      "iso3": "CZE",
+      "iso2": "CZ",
+      "name_en": "Czech Republic",
+      "name_fr": "République Tchèque",
+      "centroid": [
+        15.873,
+        49.74
+      ],
+      "has_geometry": true
+    },
+    "204": {
+      "m49": "204",
+      "iso3": "BEN",
+      "iso2": "BJ",
+      "name_en": "Benin",
+      "name_fr": "Bénin",
+      "centroid": [
+        2.312,
+        9.956
+      ],
+      "has_geometry": true
+    },
+    "208": {
+      "m49": "208",
+      "iso3": "DNK",
+      "iso2": "DK",
+      "name_en": "Denmark",
+      "name_fr": "Danemark",
+      "centroid": [
+        9.605,
+        56.354
+      ],
+      "has_geometry": true
+    },
+    "212": {
+      "m49": "212",
+      "iso3": "DMA",
+      "iso2": "DM",
+      "name_en": "Dominica",
+      "name_fr": "Dominique",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "214": {
+      "m49": "214",
+      "iso3": "DOM",
+      "iso2": "DO",
+      "name_en": "Dominican Republic",
+      "name_fr": "République Dominicaine",
+      "centroid": [
+        -70.445,
+        18.753
+      ],
+      "has_geometry": true
+    },
+    "218": {
+      "m49": "218",
+      "iso3": "ECU",
+      "iso2": "EC",
+      "name_en": "Ecuador",
+      "name_fr": "Équateur",
+      "centroid": [
+        -78.809,
+        -1.683
+      ],
+      "has_geometry": true
+    },
+    "222": {
+      "m49": "222",
+      "iso3": "SLV",
+      "iso2": "SV",
+      "name_en": "El Salvador",
+      "name_fr": "El Salvador",
+      "centroid": [
+        -88.897,
+        13.824
+      ],
+      "has_geometry": true
+    },
+    "226": {
+      "m49": "226",
+      "iso3": "GNQ",
+      "iso2": "GQ",
+      "name_en": "Equatorial Guinea",
+      "name_fr": "Guinée équatoriale",
+      "centroid": [
+        10.14,
+        1.474
+      ],
+      "has_geometry": true
+    },
+    "231": {
+      "m49": "231",
+      "iso3": "ETH",
+      "iso2": "ET",
+      "name_en": "Ethiopia",
+      "name_fr": "Éthiopie",
+      "centroid": [
+        39.061,
+        9
+      ],
+      "has_geometry": true
+    },
+    "232": {
+      "m49": "232",
+      "iso3": "ERI",
+      "iso2": "ER",
+      "name_en": "Eritrea",
+      "name_fr": "Érythrée",
+      "centroid": [
+        39.705,
+        14.723
+      ],
+      "has_geometry": true
+    },
+    "233": {
+      "m49": "233",
+      "iso3": "EST",
+      "iso2": "EE",
+      "name_en": "Estonia",
+      "name_fr": "Estonie",
+      "centroid": [
+        25.797,
+        58.551
+      ],
+      "has_geometry": true
+    },
+    "234": {
+      "m49": "234",
+      "iso3": "FRO",
+      "iso2": "FO",
+      "name_en": "Faroe Islands",
+      "name_fr": "Îles Féroé",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "238": {
+      "m49": "238",
+      "iso3": "FLK",
+      "iso2": "FK",
+      "name_en": "Falkland Islands (Malvinas)",
+      "name_fr": "Îles Malouines",
+      "centroid": [
+        -59.405,
+        -51.722
+      ],
+      "has_geometry": true
+    },
+    "239": {
+      "m49": "239",
+      "iso3": "SGS",
+      "iso2": "GS",
+      "name_en": "South Georgia and the South Sandwich Islands",
+      "name_fr": "Géorgie du Sud-et-les Îles Sandwich du Sud",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "242": {
+      "m49": "242",
+      "iso3": "FJI",
+      "iso2": "FJ",
+      "name_en": "Fiji",
+      "name_fr": "Fidji",
+      "centroid": [
+        35.548,
+        -16.448
+      ],
+      "has_geometry": true
+    },
+    "246": {
+      "m49": "246",
+      "iso3": "FIN",
+      "iso2": "FI",
+      "name_en": "Finland",
+      "name_fr": "Finlande",
+      "centroid": [
+        25.696,
+        65.38
+      ],
+      "has_geometry": true
+    },
+    "248": {
+      "m49": "248",
+      "iso3": "ALA",
+      "iso2": "AX",
+      "name_en": "Åland Islands",
+      "name_fr": "Åland",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "250": {
+      "m49": "250",
+      "iso3": "FRA",
+      "iso2": "FR",
+      "name_en": "France",
+      "name_fr": "France",
+      "centroid": [
+        3.239,
+        46.952
+      ],
+      "has_geometry": true
+    },
+    "254": {
+      "m49": "254",
+      "iso3": "GUF",
+      "iso2": "GF",
+      "name_en": "French Guiana",
+      "name_fr": "Guyane française",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "258": {
+      "m49": "258",
+      "iso3": "PYF",
+      "iso2": "PF",
+      "name_en": "French Polynesia",
+      "name_fr": "Polynésie française",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "260": {
+      "m49": "260",
+      "iso3": "ATF",
+      "iso2": "TF",
+      "name_en": "French Southern Territories",
+      "name_fr": "Terres australes françaises",
+      "centroid": [
+        69.527,
+        -49.18
+      ],
+      "has_geometry": true
+    },
+    "262": {
+      "m49": "262",
+      "iso3": "DJI",
+      "iso2": "DJ",
+      "name_en": "Djibouti",
+      "name_fr": "Djibouti",
+      "centroid": [
+        42.534,
+        11.748
+      ],
+      "has_geometry": true
+    },
+    "266": {
+      "m49": "266",
+      "iso3": "GAB",
+      "iso2": "GA",
+      "name_en": "Gabon",
+      "name_fr": "Gabon",
+      "centroid": [
+        11.912,
+        -0.424
+      ],
+      "has_geometry": true
+    },
+    "268": {
+      "m49": "268",
+      "iso3": "GEO",
+      "iso2": "GE",
+      "name_en": "Georgia",
+      "name_fr": "Géorgie",
+      "centroid": [
+        43.512,
+        42.207
+      ],
+      "has_geometry": true
+    },
+    "270": {
+      "m49": "270",
+      "iso3": "GMB",
+      "iso2": "GM",
+      "name_en": "Republic of The Gambia",
+      "name_fr": "Gambie",
+      "centroid": [
+        -15.192,
+        13.495
+      ],
+      "has_geometry": true
+    },
+    "275": {
+      "m49": "275",
+      "iso3": "PSE",
+      "iso2": "PS",
+      "name_en": "State of Palestine",
+      "name_fr": "Palestine",
+      "centroid": [
+        35.221,
+        31.849
+      ],
+      "has_geometry": true
+    },
+    "276": {
+      "m49": "276",
+      "iso3": "DEU",
+      "iso2": "DE",
+      "name_en": "Germany",
+      "name_fr": "Allemagne",
+      "centroid": [
+        10.631,
+        50.997
+      ],
+      "has_geometry": true
+    },
+    "288": {
+      "m49": "288",
+      "iso3": "GHA",
+      "iso2": "GH",
+      "name_en": "Ghana",
+      "name_fr": "Ghana",
+      "centroid": [
+        -1.012,
+        8.177
+      ],
+      "has_geometry": true
+    },
+    "292": {
+      "m49": "292",
+      "iso3": "GIB",
+      "iso2": "GI",
+      "name_en": "Gibraltar",
+      "name_fr": "Gibraltar",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "296": {
+      "m49": "296",
+      "iso3": "KIR",
+      "iso2": "KI",
+      "name_en": "Kiribati",
+      "name_fr": "Kiribati",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "300": {
+      "m49": "300",
+      "iso3": "GRC",
+      "iso2": "GR",
+      "name_en": "Greece",
+      "name_fr": "Grèce",
+      "centroid": [
+        23.142,
+        39.76
+      ],
+      "has_geometry": true
+    },
+    "304": {
+      "m49": "304",
+      "iso3": "GRL",
+      "iso2": "GL",
+      "name_en": "Greenland",
+      "name_fr": "Groenland",
+      "centroid": [
+        -40.988,
+        74.083
+      ],
+      "has_geometry": true
+    },
+    "308": {
+      "m49": "308",
+      "iso3": "GRD",
+      "iso2": "GD",
+      "name_en": "Grenada",
+      "name_fr": "Grenade",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "312": {
+      "m49": "312",
+      "iso3": "GLP",
+      "iso2": "GP",
+      "name_en": "Guadeloupe",
+      "name_fr": "Guadeloupe",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "316": {
+      "m49": "316",
+      "iso3": "GUM",
+      "iso2": "GU",
+      "name_en": "Guam",
+      "name_fr": "Guam",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "320": {
+      "m49": "320",
+      "iso3": "GTM",
+      "iso2": "GT",
+      "name_en": "Guatemala",
+      "name_fr": "Guatemala",
+      "centroid": [
+        -90.212,
+        15.56
+      ],
+      "has_geometry": true
+    },
+    "324": {
+      "m49": "324",
+      "iso3": "GIN",
+      "iso2": "GN",
+      "name_en": "Guinea",
+      "name_fr": "Guinée",
+      "centroid": [
+        -10.945,
+        10.388
+      ],
+      "has_geometry": true
+    },
+    "328": {
+      "m49": "328",
+      "iso3": "GUY",
+      "iso2": "GY",
+      "name_en": "Guyana",
+      "name_fr": "Guyana",
+      "centroid": [
+        -58.959,
+        4.548
+      ],
+      "has_geometry": true
+    },
+    "332": {
+      "m49": "332",
+      "iso3": "HTI",
+      "iso2": "HT",
+      "name_en": "Haiti",
+      "name_fr": "Haïti",
+      "centroid": [
+        -72.752,
+        18.796
+      ],
+      "has_geometry": true
+    },
+    "334": {
+      "m49": "334",
+      "iso3": "HMD",
+      "iso2": "HM",
+      "name_en": "Heard Island and McDonald Islands",
+      "name_fr": "Îles Heard-et-MacDonald",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "336": {
+      "m49": "336",
+      "iso3": "VAT",
+      "iso2": "VA",
+      "name_en": "Holy See (Vatican City State)",
+      "name_fr": "Saint-Siège (Vatican)",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "340": {
+      "m49": "340",
+      "iso3": "HND",
+      "iso2": "HN",
+      "name_en": "Honduras",
+      "name_fr": "Honduras",
+      "centroid": [
+        -86.364,
+        14.742
+      ],
+      "has_geometry": true
+    },
+    "344": {
+      "m49": "344",
+      "iso3": "HKG",
+      "iso2": "HK",
+      "name_en": "Hong Kong",
+      "name_fr": "Hong Kong",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "348": {
+      "m49": "348",
+      "iso3": "HUN",
+      "iso2": "HU",
+      "name_en": "Hungary",
+      "name_fr": "Hongrie",
+      "centroid": [
+        19.15,
+        47.433
+      ],
+      "has_geometry": true
+    },
+    "352": {
+      "m49": "352",
+      "iso3": "ISL",
+      "iso2": "IS",
+      "name_en": "Iceland",
+      "name_fr": "Islande",
+      "centroid": [
+        -19.517,
+        65.216
+      ],
+      "has_geometry": true
+    },
+    "356": {
+      "m49": "356",
+      "iso3": "IND",
+      "iso2": "IN",
+      "name_en": "India",
+      "name_fr": "Inde",
+      "centroid": [
+        83.486,
+        23.934
+      ],
+      "has_geometry": true
+    },
+    "360": {
+      "m49": "360",
+      "iso3": "IDN",
+      "iso2": "ID",
+      "name_en": "Indonesia",
+      "name_fr": "Indonésie",
+      "centroid": [
+        113.855,
+        -0.033
+      ],
+      "has_geometry": true
+    },
+    "364": {
+      "m49": "364",
+      "iso3": "IRN",
+      "iso2": "IR",
+      "name_en": "Islamic Republic of Iran",
+      "name_fr": "Iran",
+      "centroid": [
+        53.409,
+        33.349
+      ],
+      "has_geometry": true
+    },
+    "368": {
+      "m49": "368",
+      "iso3": "IRQ",
+      "iso2": "IQ",
+      "name_en": "Iraq",
+      "name_fr": "Irak",
+      "centroid": [
+        44.578,
+        33.483
+      ],
+      "has_geometry": true
+    },
+    "372": {
+      "m49": "372",
+      "iso3": "IRL",
+      "iso2": "IE",
+      "name_en": "Ireland",
+      "name_fr": "Irlande",
+      "centroid": [
+        -7.851,
+        53.504
+      ],
+      "has_geometry": true
+    },
+    "376": {
+      "m49": "376",
+      "iso3": "ISR",
+      "iso2": "IL",
+      "name_en": "Israel",
+      "name_fr": "Israël",
+      "centroid": [
+        35.162,
+        32.032
+      ],
+      "has_geometry": true
+    },
+    "380": {
+      "m49": "380",
+      "iso3": "ITA",
+      "iso2": "IT",
+      "name_en": "Italy",
+      "name_fr": "Italie",
+      "centroid": [
+        12.66,
+        43.028
+      ],
+      "has_geometry": true
+    },
+    "384": {
+      "m49": "384",
+      "iso3": "CIV",
+      "iso2": "CI",
+      "name_en": "Cote d'Ivoire",
+      "name_fr": "Côte-d'Ivoire",
+      "centroid": [
+        -6.308,
+        7.894
+      ],
+      "has_geometry": true
+    },
+    "388": {
+      "m49": "388",
+      "iso3": "JAM",
+      "iso2": "JM",
+      "name_en": "Jamaica",
+      "name_fr": "Jamaïque",
+      "centroid": [
+        -77.326,
+        18.157
+      ],
+      "has_geometry": true
+    },
+    "392": {
+      "m49": "392",
+      "iso3": "JPN",
+      "iso2": "JP",
+      "name_en": "Japan",
+      "name_fr": "Japon",
+      "centroid": [
+        135.832,
+        35.624
+      ],
+      "has_geometry": true
+    },
+    "398": {
+      "m49": "398",
+      "iso3": "KAZ",
+      "iso2": "KZ",
+      "name_en": "Kazakhstan",
+      "name_fr": "Kazakhstan",
+      "centroid": [
+        65.053,
+        47.246
+      ],
+      "has_geometry": true
+    },
+    "400": {
+      "m49": "400",
+      "iso3": "JOR",
+      "iso2": "JO",
+      "name_en": "Jordan",
+      "name_fr": "Jordanie",
+      "centroid": [
+        36.712,
+        31.063
+      ],
+      "has_geometry": true
+    },
+    "404": {
+      "m49": "404",
+      "iso3": "KEN",
+      "iso2": "KE",
+      "name_en": "Kenya",
+      "name_fr": "Kenya",
+      "centroid": [
+        37.785,
+        1.275
+      ],
+      "has_geometry": true
+    },
+    "408": {
+      "m49": "408",
+      "iso3": "PRK",
+      "iso2": "KP",
+      "name_en": "North Korea",
+      "name_fr": "Corée du Nord",
+      "centroid": [
+        127.25,
+        39.826
+      ],
+      "has_geometry": true
+    },
+    "410": {
+      "m49": "410",
+      "iso3": "KOR",
+      "iso2": "KR",
+      "name_en": "South Korea",
+      "name_fr": "Corée du Sud",
+      "centroid": [
+        127.539,
+        36.659
+      ],
+      "has_geometry": true
+    },
+    "414": {
+      "m49": "414",
+      "iso3": "KWT",
+      "iso2": "KW",
+      "name_en": "Kuwait",
+      "name_fr": "Koweït",
+      "centroid": [
+        47.714,
+        29.257
+      ],
+      "has_geometry": true
+    },
+    "417": {
+      "m49": "417",
+      "iso3": "KGZ",
+      "iso2": "KG",
+      "name_en": "Kyrgyzstan",
+      "name_fr": "Kirghizistan",
+      "centroid": [
+        74.065,
+        41.337
+      ],
+      "has_geometry": true
+    },
+    "418": {
+      "m49": "418",
+      "iso3": "LAO",
+      "iso2": "LA",
+      "name_en": "Lao People's Democratic Republic",
+      "name_fr": "Laos",
+      "centroid": [
+        103.59,
+        18.397
+      ],
+      "has_geometry": true
+    },
+    "422": {
+      "m49": "422",
+      "iso3": "LBN",
+      "iso2": "LB",
+      "name_en": "Lebanon",
+      "name_fr": "Liban",
+      "centroid": [
+        35.855,
+        33.85
+      ],
+      "has_geometry": true
+    },
+    "426": {
+      "m49": "426",
+      "iso3": "LSO",
+      "iso2": "LS",
+      "name_en": "Lesotho",
+      "name_fr": "Lesotho",
+      "centroid": [
+        28.315,
+        -29.642
+      ],
+      "has_geometry": true
+    },
+    "428": {
+      "m49": "428",
+      "iso3": "LVA",
+      "iso2": "LV",
+      "name_en": "Latvia",
+      "name_fr": "Lettonie",
+      "centroid": [
+        24.828,
+        56.828
+      ],
+      "has_geometry": true
+    },
+    "430": {
+      "m49": "430",
+      "iso3": "LBR",
+      "iso2": "LR",
+      "name_en": "Liberia",
+      "name_fr": "Libéria",
+      "centroid": [
+        -9.17,
+        6.718
+      ],
+      "has_geometry": true
+    },
+    "434": {
+      "m49": "434",
+      "iso3": "LBY",
+      "iso2": "LY",
+      "name_en": "Libya",
+      "name_fr": "Libye",
+      "centroid": [
+        16.486,
+        28.595
+      ],
+      "has_geometry": true
+    },
+    "438": {
+      "m49": "438",
+      "iso3": "LIE",
+      "iso2": "LI",
+      "name_en": "Liechtenstein",
+      "name_fr": "Liechtenstein",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "440": {
+      "m49": "440",
+      "iso3": "LTU",
+      "iso2": "LT",
+      "name_en": "Lithuania",
+      "name_fr": "Lituanie",
+      "centroid": [
+        23.878,
+        55.178
+      ],
+      "has_geometry": true
+    },
+    "442": {
+      "m49": "442",
+      "iso3": "LUX",
+      "iso2": "LU",
+      "name_en": "Luxembourg",
+      "name_fr": "Luxembourg",
+      "centroid": [
+        5.972,
+        49.759
+      ],
+      "has_geometry": true
+    },
+    "446": {
+      "m49": "446",
+      "iso3": "MAC",
+      "iso2": "MO",
+      "name_en": "Macao",
+      "name_fr": "Macao",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "450": {
+      "m49": "450",
+      "iso3": "MDG",
+      "iso2": "MG",
+      "name_en": "Madagascar",
+      "name_fr": "Madagascar",
+      "centroid": [
+        46.936,
+        -18.086
+      ],
+      "has_geometry": true
+    },
+    "454": {
+      "m49": "454",
+      "iso3": "MWI",
+      "iso2": "MW",
+      "name_en": "Malawi",
+      "name_fr": "Malawi",
+      "centroid": [
+        34.111,
+        -13.051
+      ],
+      "has_geometry": true
+    },
+    "458": {
+      "m49": "458",
+      "iso3": "MYS",
+      "iso2": "MY",
+      "name_en": "Malaysia",
+      "name_fr": "Malaisie",
+      "centroid": [
+        114.681,
+        3.666
+      ],
+      "has_geometry": true
+    },
+    "462": {
+      "m49": "462",
+      "iso3": "MDV",
+      "iso2": "MV",
+      "name_en": "Maldives",
+      "name_fr": "Maldives",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "466": {
+      "m49": "466",
+      "iso3": "MLI",
+      "iso2": "ML",
+      "name_en": "Mali",
+      "name_fr": "Mali",
+      "centroid": [
+        -5.726,
+        14.101
+      ],
+      "has_geometry": true
+    },
+    "470": {
+      "m49": "470",
+      "iso3": "MLT",
+      "iso2": "MT",
+      "name_en": "Malta",
+      "name_fr": "Malte",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "474": {
+      "m49": "474",
+      "iso3": "MTQ",
+      "iso2": "MQ",
+      "name_en": "Martinique",
+      "name_fr": "Martinique",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "478": {
+      "m49": "478",
+      "iso3": "MRT",
+      "iso2": "MR",
+      "name_en": "Mauritania",
+      "name_fr": "Mauritanie",
+      "centroid": [
+        -12.303,
+        18.774
+      ],
+      "has_geometry": true
+    },
+    "480": {
+      "m49": "480",
+      "iso3": "MUS",
+      "iso2": "MU",
+      "name_en": "Mauritius",
+      "name_fr": "Maurice",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "484": {
+      "m49": "484",
+      "iso3": "MEX",
+      "iso2": "MX",
+      "name_en": "Mexico",
+      "name_fr": "Mexique",
+      "centroid": [
+        -103.048,
+        23.823
+      ],
+      "has_geometry": true
+    },
+    "492": {
+      "m49": "492",
+      "iso3": "MCO",
+      "iso2": "MC",
+      "name_en": "Monaco",
+      "name_fr": "Monaco",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "496": {
+      "m49": "496",
+      "iso3": "MNG",
+      "iso2": "MN",
+      "name_en": "Mongolia",
+      "name_fr": "Mongolie",
+      "centroid": [
+        104.813,
+        47.176
+      ],
+      "has_geometry": true
+    },
+    "498": {
+      "m49": "498",
+      "iso3": "MDA",
+      "iso2": "MD",
+      "name_en": "Moldova, Republic of",
+      "name_fr": "Moldavie",
+      "centroid": [
+        28.542,
+        47.002
+      ],
+      "has_geometry": true
+    },
+    "499": {
+      "m49": "499",
+      "iso3": "MNE",
+      "iso2": "ME",
+      "name_en": "Montenegro",
+      "name_fr": "Monténégro",
+      "centroid": [
+        19.41,
+        42.75
+      ],
+      "has_geometry": true
+    },
+    "500": {
+      "m49": "500",
+      "iso3": "MSR",
+      "iso2": "MS",
+      "name_en": "Montserrat",
+      "name_fr": "Montserrat",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "504": {
+      "m49": "504",
+      "iso3": "MAR",
+      "iso2": "MA",
+      "name_en": "Morocco",
+      "name_fr": "Maroc",
+      "centroid": [
+        -9.543,
+        28.667
+      ],
+      "has_geometry": true
+    },
+    "508": {
+      "m49": "508",
+      "iso3": "MOZ",
+      "iso2": "MZ",
+      "name_en": "Mozambique",
+      "name_fr": "Mozambique",
+      "centroid": [
+        34.87,
+        -17.997
+      ],
+      "has_geometry": true
+    },
+    "512": {
+      "m49": "512",
+      "iso3": "OMN",
+      "iso2": "OM",
+      "name_en": "Oman",
+      "name_fr": "Oman",
+      "centroid": [
+        56.6,
+        20.814
+      ],
+      "has_geometry": true
+    },
+    "516": {
+      "m49": "516",
+      "iso3": "NAM",
+      "iso2": "NA",
+      "name_en": "Namibia",
+      "name_fr": "Namibie",
+      "centroid": [
+        17.883,
+        -21.486
+      ],
+      "has_geometry": true
+    },
+    "520": {
+      "m49": "520",
+      "iso3": "NRU",
+      "iso2": "NR",
+      "name_en": "Nauru",
+      "name_fr": "Nauru",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "524": {
+      "m49": "524",
+      "iso3": "NPL",
+      "iso2": "NP",
+      "name_en": "Nepal",
+      "name_fr": "Népal",
+      "centroid": [
+        84.396,
+        28.224
+      ],
+      "has_geometry": true
+    },
+    "528": {
+      "m49": "528",
+      "iso3": "NLD",
+      "iso2": "NL",
+      "name_en": "Netherlands",
+      "name_fr": "Pays-Bas",
+      "centroid": [
+        5.548,
+        52.055
+      ],
+      "has_geometry": true
+    },
+    "531": {
+      "m49": "531",
+      "iso3": "CUW",
+      "iso2": "CW",
+      "name_en": "Curaçao",
+      "name_fr": "Curaçao",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "533": {
+      "m49": "533",
+      "iso3": "ABW",
+      "iso2": "AW",
+      "name_en": "Aruba",
+      "name_fr": "Aruba",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "534": {
+      "m49": "534",
+      "iso3": "SXM",
+      "iso2": "SX",
+      "name_en": "Sint Maarten (Dutch part)",
+      "name_fr": "Saint-Martin (partie néerlandaise)",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "535": {
+      "m49": "535",
+      "iso3": "BES",
+      "iso2": "BQ",
+      "name_en": "Bonaire, Sint Eustatius and Saba",
+      "name_fr": "Bonaire, Saint-Eustache et Saba",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "540": {
+      "m49": "540",
+      "iso3": "NCL",
+      "iso2": "NC",
+      "name_en": "New Caledonia",
+      "name_fr": "Nouvelle-Calédonie",
+      "centroid": [
+        165.489,
+        -21.186
+      ],
+      "has_geometry": true
+    },
+    "548": {
+      "m49": "548",
+      "iso3": "VUT",
+      "iso2": "VU",
+      "name_en": "Vanuatu",
+      "name_fr": "Vanuatu",
+      "centroid": [
+        166.908,
+        -15.33
+      ],
+      "has_geometry": true
+    },
+    "554": {
+      "m49": "554",
+      "iso3": "NZL",
+      "iso2": "NZ",
+      "name_en": "New Zealand",
+      "name_fr": "Nouvelle-Zélande",
+      "centroid": [
+        171.025,
+        -43.539
+      ],
+      "has_geometry": true
+    },
+    "558": {
+      "m49": "558",
+      "iso3": "NIC",
+      "iso2": "NI",
+      "name_en": "Nicaragua",
+      "name_fr": "Nicaragua",
+      "centroid": [
+        -85.004,
+        13.121
+      ],
+      "has_geometry": true
+    },
+    "562": {
+      "m49": "562",
+      "iso3": "NER",
+      "iso2": "NE",
+      "name_en": "Niger",
+      "name_fr": "Niger",
+      "centroid": [
+        8.63,
+        15.349
+      ],
+      "has_geometry": true
+    },
+    "566": {
+      "m49": "566",
+      "iso3": "NGA",
+      "iso2": "NG",
+      "name_en": "Nigeria",
+      "name_fr": "Nigéria",
+      "centroid": [
+        8.448,
+        9.792
+      ],
+      "has_geometry": true
+    },
+    "570": {
+      "m49": "570",
+      "iso3": "NIU",
+      "iso2": "NU",
+      "name_en": "Niue",
+      "name_fr": "Niué",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "574": {
+      "m49": "574",
+      "iso3": "NFK",
+      "iso2": "NF",
+      "name_en": "Norfolk Island",
+      "name_fr": "Île Norfolk",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "578": {
+      "m49": "578",
+      "iso3": "NOR",
+      "iso2": "NO",
+      "name_en": "Norway",
+      "name_fr": "Norvège",
+      "centroid": [
+        17.821,
+        66.164
+      ],
+      "has_geometry": true
+    },
+    "580": {
+      "m49": "580",
+      "iso3": "MNP",
+      "iso2": "MP",
+      "name_en": "Northern Mariana Islands",
+      "name_fr": "Îles Mariannes du Nord",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "581": {
+      "m49": "581",
+      "iso3": "UMI",
+      "iso2": "UM",
+      "name_en": "United States Minor Outlying Islands",
+      "name_fr": "Îles mineures éloignées des États-Unis",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "583": {
+      "m49": "583",
+      "iso3": "FSM",
+      "iso2": "FM",
+      "name_en": "Micronesia, Federated States of",
+      "name_fr": "Micronésie",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "584": {
+      "m49": "584",
+      "iso3": "MHL",
+      "iso2": "MH",
+      "name_en": "Marshall Islands",
+      "name_fr": "Îles Marshall",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "585": {
+      "m49": "585",
+      "iso3": "PLW",
+      "iso2": "PW",
+      "name_en": "Palau",
+      "name_fr": "Palaos",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "586": {
+      "m49": "586",
+      "iso3": "PAK",
+      "iso2": "PK",
+      "name_en": "Pakistan",
+      "name_fr": "Pakistan",
+      "centroid": [
+        69.314,
+        30.718
+      ],
+      "has_geometry": true
+    },
+    "591": {
+      "m49": "591",
+      "iso3": "PAN",
+      "iso2": "PA",
+      "name_en": "Panama",
+      "name_fr": "Panama",
+      "centroid": [
+        -80.376,
+        8.492
+      ],
+      "has_geometry": true
+    },
+    "598": {
+      "m49": "598",
+      "iso3": "PNG",
+      "iso2": "PG",
+      "name_en": "Papua New Guinea",
+      "name_fr": "Papouasie-Nouvelle-Guinée",
+      "centroid": [
+        146.372,
+        -7.929
+      ],
+      "has_geometry": true
+    },
+    "600": {
+      "m49": "600",
+      "iso3": "PRY",
+      "iso2": "PY",
+      "name_en": "Paraguay",
+      "name_fr": "Paraguay",
+      "centroid": [
+        -57.551,
+        -23.4
+      ],
+      "has_geometry": true
+    },
+    "604": {
+      "m49": "604",
+      "iso3": "PER",
+      "iso2": "PE",
+      "name_en": "Peru",
+      "name_fr": "Pérou",
+      "centroid": [
+        -74.138,
+        -7.799
+      ],
+      "has_geometry": true
+    },
+    "608": {
+      "m49": "608",
+      "iso3": "PHL",
+      "iso2": "PH",
+      "name_en": "Philippines",
+      "name_fr": "Philippines",
+      "centroid": [
+        121.8,
+        15.28
+      ],
+      "has_geometry": true
+    },
+    "612": {
+      "m49": "612",
+      "iso3": "PCN",
+      "iso2": "PN",
+      "name_en": "Pitcairn",
+      "name_fr": "Îles Pitcairn",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "616": {
+      "m49": "616",
+      "iso3": "POL",
+      "iso2": "PL",
+      "name_en": "Poland",
+      "name_fr": "Pologne",
+      "centroid": [
+        19.385,
+        51.696
+      ],
+      "has_geometry": true
+    },
+    "620": {
+      "m49": "620",
+      "iso3": "PRT",
+      "iso2": "PT",
+      "name_en": "Portugal",
+      "name_fr": "Portugal",
+      "centroid": [
+        -8.007,
+        39.698
+      ],
+      "has_geometry": true
+    },
+    "624": {
+      "m49": "624",
+      "iso3": "GNB",
+      "iso2": "GW",
+      "name_en": "Guinea-Bissau",
+      "name_fr": "Guinée-Bissau",
+      "centroid": [
+        -15.133,
+        11.957
+      ],
+      "has_geometry": true
+    },
+    "626": {
+      "m49": "626",
+      "iso3": "TLS",
+      "iso2": "TL",
+      "name_en": "Timor-Leste",
+      "name_fr": "Timor-Leste",
+      "centroid": [
+        125.999,
+        -8.731
+      ],
+      "has_geometry": true
+    },
+    "630": {
+      "m49": "630",
+      "iso3": "PRI",
+      "iso2": "PR",
+      "name_en": "Puerto Rico",
+      "name_fr": "Porto Rico",
+      "centroid": [
+        -66.452,
+        18.246
+      ],
+      "has_geometry": true
+    },
+    "634": {
+      "m49": "634",
+      "iso3": "QAT",
+      "iso2": "QA",
+      "name_en": "Qatar",
+      "name_fr": "Qatar",
+      "centroid": [
+        51.194,
+        25.32
+      ],
+      "has_geometry": true
+    },
+    "638": {
+      "m49": "638",
+      "iso3": "REU",
+      "iso2": "RE",
+      "name_en": "Reunion",
+      "name_fr": "Réunion",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "642": {
+      "m49": "642",
+      "iso3": "ROU",
+      "iso2": "RO",
+      "name_en": "Romania",
+      "name_fr": "Roumanie",
+      "centroid": [
+        25.118,
+        45.865
+      ],
+      "has_geometry": true
+    },
+    "643": {
+      "m49": "643",
+      "iso3": "RUS",
+      "iso2": "RU",
+      "name_en": "Russian Federation",
+      "name_fr": "Russie",
+      "centroid": [
+        77.72,
+        59.593
+      ],
+      "has_geometry": true
+    },
+    "646": {
+      "m49": "646",
+      "iso3": "RWA",
+      "iso2": "RW",
+      "name_en": "Rwanda",
+      "name_fr": "Rwanda",
+      "centroid": [
+        29.844,
+        -2.046
+      ],
+      "has_geometry": true
+    },
+    "652": {
+      "m49": "652",
+      "iso3": "BLM",
+      "iso2": "BL",
+      "name_en": "Saint Barthélemy",
+      "name_fr": "Saint-Barthélemy",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "654": {
+      "m49": "654",
+      "iso3": "SHN",
+      "iso2": "SH",
+      "name_en": "Saint Helena",
+      "name_fr": "Sainte-Hélène",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "659": {
+      "m49": "659",
+      "iso3": "KNA",
+      "iso2": "KN",
+      "name_en": "Saint Kitts and Nevis",
+      "name_fr": "Saint-Christophe-et-Niévès",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "660": {
+      "m49": "660",
+      "iso3": "AIA",
+      "iso2": "AI",
+      "name_en": "Anguilla",
+      "name_fr": "Anguilla",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "662": {
+      "m49": "662",
+      "iso3": "LCA",
+      "iso2": "LC",
+      "name_en": "Saint Lucia",
+      "name_fr": "Sainte-Lucie",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "663": {
+      "m49": "663",
+      "iso3": "MAF",
+      "iso2": "MF",
+      "name_en": "Saint Martin (French part)",
+      "name_fr": "Saint-Martin (partie française)",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "666": {
+      "m49": "666",
+      "iso3": "SPM",
+      "iso2": "PM",
+      "name_en": "Saint Pierre and Miquelon",
+      "name_fr": "Saint-Pierre-et-Miquelon",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "670": {
+      "m49": "670",
+      "iso3": "VCT",
+      "iso2": "VC",
+      "name_en": "Saint Vincent and the Grenadines",
+      "name_fr": "Saint-Vincent-et-les-Grenadines",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "674": {
+      "m49": "674",
+      "iso3": "SMR",
+      "iso2": "SM",
+      "name_en": "San Marino",
+      "name_fr": "Saint-Marin",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "678": {
+      "m49": "678",
+      "iso3": "STP",
+      "iso2": "ST",
+      "name_en": "Sao Tome and Principe",
+      "name_fr": "São Tomé-et-Principe",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "682": {
+      "m49": "682",
+      "iso3": "SAU",
+      "iso2": "SA",
+      "name_en": "Saudi Arabia",
+      "name_fr": "Arabie Saoudite",
+      "centroid": [
+        43.709,
+        23.969
+      ],
+      "has_geometry": true
+    },
+    "686": {
+      "m49": "686",
+      "iso3": "SEN",
+      "iso2": "SN",
+      "name_en": "Senegal",
+      "name_fr": "Sénégal",
+      "centroid": [
+        -14.542,
+        13.884
+      ],
+      "has_geometry": true
+    },
+    "688": {
+      "m49": "688",
+      "iso3": "SRB",
+      "iso2": "RS",
+      "name_en": "Serbia",
+      "name_fr": "Serbie",
+      "centroid": [
+        20.987,
+        43.784
+      ],
+      "has_geometry": true
+    },
+    "690": {
+      "m49": "690",
+      "iso3": "SYC",
+      "iso2": "SC",
+      "name_en": "Seychelles",
+      "name_fr": "Seychelles",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "694": {
+      "m49": "694",
+      "iso3": "SLE",
+      "iso2": "SL",
+      "name_en": "Sierra Leone",
+      "name_fr": "Sierra Leone",
+      "centroid": [
+        -11.629,
+        8.589
+      ],
+      "has_geometry": true
+    },
+    "702": {
+      "m49": "702",
+      "iso3": "SGP",
+      "iso2": "SG",
+      "name_en": "Singapore",
+      "name_fr": "Singapour",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "703": {
+      "m49": "703",
+      "iso3": "SVK",
+      "iso2": "SK",
+      "name_en": "Slovakia",
+      "name_fr": "Slovaquie",
+      "centroid": [
+        19.252,
+        48.754
+      ],
+      "has_geometry": true
+    },
+    "704": {
+      "m49": "704",
+      "iso3": "VNM",
+      "iso2": "VN",
+      "name_en": "Vietnam",
+      "name_fr": "Vietnam",
+      "centroid": [
+        105.976,
+        16.85
+      ],
+      "has_geometry": true
+    },
+    "705": {
+      "m49": "705",
+      "iso3": "SVN",
+      "iso2": "SI",
+      "name_en": "Slovenia",
+      "name_fr": "Slovénie",
+      "centroid": [
+        15.065,
+        46.083
+      ],
+      "has_geometry": true
+    },
+    "706": {
+      "m49": "706",
+      "iso3": "SOM",
+      "iso2": "SO",
+      "name_en": "Somalia",
+      "name_fr": "Somalie",
+      "centroid": [
+        46.991,
+        6.65
+      ],
+      "has_geometry": true
+    },
+    "710": {
+      "m49": "710",
+      "iso3": "ZAF",
+      "iso2": "ZA",
+      "name_en": "South Africa",
+      "name_fr": "Afrique du Sud",
+      "centroid": [
+        24.823,
+        -28.604
+      ],
+      "has_geometry": true
+    },
+    "716": {
+      "m49": "716",
+      "iso3": "ZWE",
+      "iso2": "ZW",
+      "name_en": "Zimbabwe",
+      "name_fr": "Zimbabwe",
+      "centroid": [
+        29.616,
+        -18.776
+      ],
+      "has_geometry": true
+    },
+    "724": {
+      "m49": "724",
+      "iso3": "ESP",
+      "iso2": "ES",
+      "name_en": "Spain",
+      "name_fr": "Espagne",
+      "centroid": [
+        -4.391,
+        40.237
+      ],
+      "has_geometry": true
+    },
+    "728": {
+      "m49": "728",
+      "iso3": "SSD",
+      "iso2": "SS",
+      "name_en": "South Sudan",
+      "name_fr": "Soudan du Sud",
+      "centroid": [
+        30.081,
+        8.082
+      ],
+      "has_geometry": true
+    },
+    "729": {
+      "m49": "729",
+      "iso3": "SDN",
+      "iso2": "SD",
+      "name_en": "Sudan",
+      "name_fr": "Soudan",
+      "centroid": [
+        29.397,
+        12.865
+      ],
+      "has_geometry": true
+    },
+    "732": {
+      "m49": "732",
+      "iso3": "ESH",
+      "iso2": "EH",
+      "name_en": "Western Sahara",
+      "name_fr": "Sahara occidental",
+      "centroid": [
+        -12.152,
+        24.671
+      ],
+      "has_geometry": true
+    },
+    "740": {
+      "m49": "740",
+      "iso3": "SUR",
+      "iso2": "SR",
+      "name_en": "Suriname",
+      "name_fr": "Suriname",
+      "centroid": [
+        -55.924,
+        3.753
+      ],
+      "has_geometry": true
+    },
+    "744": {
+      "m49": "744",
+      "iso3": "SJM",
+      "iso2": "SJ",
+      "name_en": "Svalbard and Jan Mayen",
+      "name_fr": "Svalbard et Île Jan Mayen",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "748": {
+      "m49": "748",
+      "iso3": "SWZ",
+      "iso2": "SZ",
+      "name_en": "Eswatini",
+      "name_fr": "Royaume d'Eswatini",
+      "centroid": [
+        31.374,
+        -26.389
+      ],
+      "has_geometry": true
+    },
+    "752": {
+      "m49": "752",
+      "iso3": "SWE",
+      "iso2": "SE",
+      "name_en": "Sweden",
+      "name_fr": "Suède",
+      "centroid": [
+        16.705,
+        62.839
+      ],
+      "has_geometry": true
+    },
+    "756": {
+      "m49": "756",
+      "iso3": "CHE",
+      "iso2": "CH",
+      "name_en": "Switzerland",
+      "name_fr": "Suisse",
+      "centroid": [
+        8.251,
+        46.765
+      ],
+      "has_geometry": true
+    },
+    "760": {
+      "m49": "760",
+      "iso3": "SYR",
+      "iso2": "SY",
+      "name_en": "Syrian Arab Republic",
+      "name_fr": "Syrie",
+      "centroid": [
+        38.036,
+        35.24
+      ],
+      "has_geometry": true
+    },
+    "762": {
+      "m49": "762",
+      "iso3": "TJK",
+      "iso2": "TJ",
+      "name_en": "Tajikistan",
+      "name_fr": "Tadjikistan",
+      "centroid": [
+        70.861,
+        38.547
+      ],
+      "has_geometry": true
+    },
+    "764": {
+      "m49": "764",
+      "iso3": "THA",
+      "iso2": "TH",
+      "name_en": "Thailand",
+      "name_fr": "Thaïlande",
+      "centroid": [
+        100.589,
+        13.163
+      ],
+      "has_geometry": true
+    },
+    "768": {
+      "m49": "768",
+      "iso3": "TGO",
+      "iso2": "TG",
+      "name_en": "Togo",
+      "name_fr": "Togo",
+      "centroid": [
+        0.868,
+        8.768
+      ],
+      "has_geometry": true
+    },
+    "772": {
+      "m49": "772",
+      "iso3": "TKL",
+      "iso2": "TK",
+      "name_en": "Tokelau",
+      "name_fr": "Tokelau",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "776": {
+      "m49": "776",
+      "iso3": "TON",
+      "iso2": "TO",
+      "name_en": "Tonga",
+      "name_fr": "Tonga",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "780": {
+      "m49": "780",
+      "iso3": "TTO",
+      "iso2": "TT",
+      "name_en": "Trinidad and Tobago",
+      "name_fr": "Trinité-et-Tobago",
+      "centroid": [
+        -61.429,
+        10.439
+      ],
+      "has_geometry": true
+    },
+    "784": {
+      "m49": "784",
+      "iso3": "ARE",
+      "iso2": "AE",
+      "name_en": "United Arab Emirates",
+      "name_fr": "Émirats Arabes Unis",
+      "centroid": [
+        54.37,
+        24.193
+      ],
+      "has_geometry": true
+    },
+    "788": {
+      "m49": "788",
+      "iso3": "TUN",
+      "iso2": "TN",
+      "name_en": "Tunisia",
+      "name_fr": "Tunisie",
+      "centroid": [
+        9.854,
+        34.14
+      ],
+      "has_geometry": true
+    },
+    "792": {
+      "m49": "792",
+      "iso3": "TUR",
+      "iso2": "TR",
+      "name_en": "Türkiye",
+      "name_fr": "Turquie",
+      "centroid": [
+        36.599,
+        38.425
+      ],
+      "has_geometry": true
+    },
+    "795": {
+      "m49": "795",
+      "iso3": "TKM",
+      "iso2": "TM",
+      "name_en": "Turkmenistan",
+      "name_fr": "Turkménistan",
+      "centroid": [
+        58.569,
+        39.284
+      ],
+      "has_geometry": true
+    },
+    "796": {
+      "m49": "796",
+      "iso3": "TCA",
+      "iso2": "TC",
+      "name_en": "Turks and Caicos Islands",
+      "name_fr": "Îles Turques-et-Caïques",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "798": {
+      "m49": "798",
+      "iso3": "TUV",
+      "iso2": "TV",
+      "name_en": "Tuvalu",
+      "name_fr": "Tuvalu",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "800": {
+      "m49": "800",
+      "iso3": "UGA",
+      "iso2": "UG",
+      "name_en": "Uganda",
+      "name_fr": "Ouganda",
+      "centroid": [
+        31.919,
+        1.343
+      ],
+      "has_geometry": true
+    },
+    "804": {
+      "m49": "804",
+      "iso3": "UKR",
+      "iso2": "UA",
+      "name_en": "Ukraine",
+      "name_fr": "Ukraine",
+      "centroid": [
+        30.437,
+        48.65
+      ],
+      "has_geometry": true
+    },
+    "807": {
+      "m49": "807",
+      "iso3": "MKD",
+      "iso2": "MK",
+      "name_en": "The Republic of North Macedonia",
+      "name_fr": "Macédoine du Nord",
+      "centroid": [
+        21.644,
+        41.633
+      ],
+      "has_geometry": true
+    },
+    "818": {
+      "m49": "818",
+      "iso3": "EGY",
+      "iso2": "EG",
+      "name_en": "Egypt",
+      "name_fr": "Égypte",
+      "centroid": [
+        31.514,
+        28.25
+      ],
+      "has_geometry": true
+    },
+    "826": {
+      "m49": "826",
+      "iso3": "GBR",
+      "iso2": "GB",
+      "name_en": "United Kingdom",
+      "name_fr": "Royaume-Uni",
+      "centroid": [
+        -3.084,
+        53.907
+      ],
+      "has_geometry": true
+    },
+    "831": {
+      "m49": "831",
+      "iso3": "GGY",
+      "iso2": "GG",
+      "name_en": "Guernsey",
+      "name_fr": "Guernesey",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "832": {
+      "m49": "832",
+      "iso3": "JEY",
+      "iso2": "JE",
+      "name_en": "Jersey",
+      "name_fr": "Jersey",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "833": {
+      "m49": "833",
+      "iso3": "IMN",
+      "iso2": "IM",
+      "name_en": "Isle of Man",
+      "name_fr": "Île de Man",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "834": {
+      "m49": "834",
+      "iso3": "TZA",
+      "iso2": "TZ",
+      "name_en": "United Republic of Tanzania",
+      "name_fr": "République unie de Tanzanie",
+      "centroid": [
+        34.352,
+        -6.631
+      ],
+      "has_geometry": true
+    },
+    "840": {
+      "m49": "840",
+      "iso3": "USA",
+      "iso2": "US",
+      "name_en": "United States of America",
+      "name_fr": "États-Unis d'Amérique",
+      "centroid": [
+        -90.225,
+        38.228
+      ],
+      "has_geometry": true
+    },
+    "850": {
+      "m49": "850",
+      "iso3": "VIR",
+      "iso2": "VI",
+      "name_en": "Virgin Islands, U.S.",
+      "name_fr": "Îles vierges américaines",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "854": {
+      "m49": "854",
+      "iso3": "BFA",
+      "iso2": "BF",
+      "name_en": "Burkina Faso",
+      "name_fr": "Burkina Faso",
+      "centroid": [
+        -1.825,
+        12.157
+      ],
+      "has_geometry": true
+    },
+    "858": {
+      "m49": "858",
+      "iso3": "URY",
+      "iso2": "UY",
+      "name_en": "Uruguay",
+      "name_fr": "Uruguay",
+      "centroid": [
+        -56.064,
+        -32.822
+      ],
+      "has_geometry": true
+    },
+    "860": {
+      "m49": "860",
+      "iso3": "UZB",
+      "iso2": "UZ",
+      "name_en": "Uzbekistan",
+      "name_fr": "Ouzbékistan",
+      "centroid": [
+        65.465,
+        41.15
+      ],
+      "has_geometry": true
+    },
+    "862": {
+      "m49": "862",
+      "iso3": "VEN",
+      "iso2": "VE",
+      "name_en": "Venezuela",
+      "name_fr": "Venezuela",
+      "centroid": [
+        -66.919,
+        7.236
+      ],
+      "has_geometry": true
+    },
+    "876": {
+      "m49": "876",
+      "iso3": "WLF",
+      "iso2": "WF",
+      "name_en": "Wallis and Futuna",
+      "name_fr": "Wallis-et-Futuna",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "882": {
+      "m49": "882",
+      "iso3": "WSM",
+      "iso2": "WS",
+      "name_en": "Samoa",
+      "name_fr": "Samoa",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "887": {
+      "m49": "887",
+      "iso3": "YEM",
+      "iso2": "YE",
+      "name_en": "Yemen",
+      "name_fr": "Yémen",
+      "centroid": [
+        46.343,
+        15.431
+      ],
+      "has_geometry": true
+    },
+    "894": {
+      "m49": "894",
+      "iso3": "ZMB",
+      "iso2": "ZM",
+      "name_en": "Zambia",
+      "name_fr": "Zambie",
+      "centroid": [
+        27.932,
+        -12.91
+      ],
+      "has_geometry": true
+    },
+    "983": {
+      "m49": "983",
+      "iso3": "XKK",
+      "iso2": "XK",
+      "name_en": "Kosovo",
+      "name_fr": "Kosovo",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "004": {
+      "m49": "004",
+      "iso3": "AFG",
+      "iso2": "AF",
+      "name_en": "Afghanistan",
+      "name_fr": "Afghanistan",
+      "centroid": [
+        67.786,
+        34.791
+      ],
+      "has_geometry": true
+    },
+    "008": {
+      "m49": "008",
+      "iso3": "ALB",
+      "iso2": "AL",
+      "name_en": "Albania",
+      "name_fr": "Albanie",
+      "centroid": [
+        20.087,
+        41.246
+      ],
+      "has_geometry": true
+    },
+    "012": {
+      "m49": "012",
+      "iso3": "DZA",
+      "iso2": "DZ",
+      "name_en": "Algeria",
+      "name_fr": "Algérie",
+      "centroid": [
+        3.208,
+        29.703
+      ],
+      "has_geometry": true
+    },
+    "016": {
+      "m49": "016",
+      "iso3": "ASM",
+      "iso2": "AS",
+      "name_en": "American Samoa",
+      "name_fr": "Samoa américaines",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "020": {
+      "m49": "020",
+      "iso3": "AND",
+      "iso2": "AD",
+      "name_en": "Andorra",
+      "name_fr": "Andorre",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "024": {
+      "m49": "024",
+      "iso3": "AGO",
+      "iso2": "AO",
+      "name_en": "Angola",
+      "name_fr": "Angola",
+      "centroid": [
+        17.457,
+        -11.013
+      ],
+      "has_geometry": true
+    },
+    "010": {
+      "m49": "010",
+      "iso3": "ATA",
+      "iso2": "AQ",
+      "name_en": "Antarctica",
+      "name_fr": "Antarctique",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "028": {
+      "m49": "028",
+      "iso3": "ATG",
+      "iso2": "AG",
+      "name_en": "Antigua and Barbuda",
+      "name_fr": "Antigua-et-Barbuda",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "032": {
+      "m49": "032",
+      "iso3": "ARG",
+      "iso2": "AR",
+      "name_en": "Argentina",
+      "name_fr": "Argentine",
+      "centroid": [
+        -65.153,
+        -37.079
+      ],
+      "has_geometry": true
+    },
+    "051": {
+      "m49": "051",
+      "iso3": "ARM",
+      "iso2": "AM",
+      "name_en": "Armenia",
+      "name_fr": "Arménie",
+      "centroid": [
+        45.248,
+        40.007
+      ],
+      "has_geometry": true
+    },
+    "036": {
+      "m49": "036",
+      "iso3": "AUS",
+      "iso2": "AU",
+      "name_en": "Australia",
+      "name_fr": "Australie",
+      "centroid": [
+        133.278,
+        -23.766
+      ],
+      "has_geometry": true
+    },
+    "040": {
+      "m49": "040",
+      "iso3": "AUT",
+      "iso2": "AT",
+      "name_en": "Austria",
+      "name_fr": "Autriche",
+      "centroid": [
+        13.387,
+        47.631
+      ],
+      "has_geometry": true
+    },
+    "031": {
+      "m49": "031",
+      "iso3": "AZE",
+      "iso2": "AZ",
+      "name_en": "Azerbaijan",
+      "name_fr": "Azerbaïdjan",
+      "centroid": [
+        47.435,
+        40.33
+      ],
+      "has_geometry": true
+    },
+    "044": {
+      "m49": "044",
+      "iso3": "BHS",
+      "iso2": "BS",
+      "name_en": "Bahamas",
+      "name_fr": "Bahamas",
+      "centroid": [
+        -77.911,
+        24.436
+      ],
+      "has_geometry": true
+    },
+    "048": {
+      "m49": "048",
+      "iso3": "BHR",
+      "iso2": "BH",
+      "name_en": "Bahrain",
+      "name_fr": "Bahreïn",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "050": {
+      "m49": "050",
+      "iso3": "BGD",
+      "iso2": "BD",
+      "name_en": "Bangladesh",
+      "name_fr": "Bangladesh",
+      "centroid": [
+        90.552,
+        23.438
+      ],
+      "has_geometry": true
+    },
+    "052": {
+      "m49": "052",
+      "iso3": "BRB",
+      "iso2": "BB",
+      "name_en": "Barbados",
+      "name_fr": "Barbade",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "056": {
+      "m49": "056",
+      "iso3": "BEL",
+      "iso2": "BE",
+      "name_en": "Belgium",
+      "name_fr": "Belgique",
+      "centroid": [
+        4.469,
+        50.62
+      ],
+      "has_geometry": true
+    },
+    "084": {
+      "m49": "084",
+      "iso3": "BLZ",
+      "iso2": "BZ",
+      "name_en": "Belize",
+      "name_fr": "Belize",
+      "centroid": [
+        -88.603,
+        17.396
+      ],
+      "has_geometry": true
+    },
+    "060": {
+      "m49": "060",
+      "iso3": "BMU",
+      "iso2": "BM",
+      "name_en": "Bermuda",
+      "name_fr": "Bermudes",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "064": {
+      "m49": "064",
+      "iso3": "BTN",
+      "iso2": "BT",
+      "name_en": "Bhutan",
+      "name_fr": "Bhoutan",
+      "centroid": [
+        90.525,
+        27.442
+      ],
+      "has_geometry": true
+    },
+    "068": {
+      "m49": "068",
+      "iso3": "BOL",
+      "iso2": "BO",
+      "name_en": "Bolivia",
+      "name_fr": "Bolivie",
+      "centroid": [
+        -64.039,
+        -16.428
+      ],
+      "has_geometry": true
+    },
+    "070": {
+      "m49": "070",
+      "iso3": "BIH",
+      "iso2": "BA",
+      "name_en": "Bosnia and Herzegovina",
+      "name_fr": "Bosnie-Herzégovine",
+      "centroid": [
+        17.839,
+        44.226
+      ],
+      "has_geometry": true
+    },
+    "072": {
+      "m49": "072",
+      "iso3": "BWA",
+      "iso2": "BW",
+      "name_en": "Botswana",
+      "name_fr": "Botswana",
+      "centroid": [
+        24.344,
+        -22.486
+      ],
+      "has_geometry": true
+    },
+    "074": {
+      "m49": "074",
+      "iso3": "BVT",
+      "iso2": "BV",
+      "name_en": "Bouvet Island",
+      "name_fr": "Île Bouvet",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "076": {
+      "m49": "076",
+      "iso3": "BRA",
+      "iso2": "BR",
+      "name_en": "Brazil",
+      "name_fr": "Brésil",
+      "centroid": [
+        -56.944,
+        -9.537
+      ],
+      "has_geometry": true
+    },
+    "086": {
+      "m49": "086",
+      "iso3": "IOT",
+      "iso2": "IO",
+      "name_en": "British Indian Ocean Territory",
+      "name_fr": "Océan Indien Britannique",
+      "has_geometry": false,
+      "centroid": null
+    },
+    "096": {
+      "m49": "096",
+      "iso3": "BRN",
+      "iso2": "BN",
+      "name_en": "Brunei Darussalam",
+      "name_fr": "Brunei Darussalam",
+      "centroid": [
+        114.934,
+        4.643
+      ],
+      "has_geometry": true
+    },
+    "090": {
+      "m49": "090",
+      "iso3": "SLB",
+      "iso2": "SB",
+      "name_en": "Solomon Islands",
+      "name_fr": "Îles Salomon",
+      "centroid": [
+        159.069,
+        -7.883
+      ],
+      "has_geometry": true
+    },
+    "092": {
+      "m49": "092",
+      "iso3": "VGB",
+      "iso2": "VG",
+      "name_en": "Virgin Islands, British",
+      "name_fr": "Îles vierges britanniques",
+      "has_geometry": false,
+      "centroid": null
+    }
+  }
+}
