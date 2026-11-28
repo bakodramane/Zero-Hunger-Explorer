@@ -473,8 +473,8 @@
       "name_en": "Fiji",
       "name_fr": "Fidji",
       "centroid": [
-        35.548,
-        -16.448
+        178.005,
+        -17.773
       ],
       "has_geometry": true
     },
@@ -1730,7 +1730,7 @@
       "name_en": "Russian Federation",
       "name_fr": "Russie",
       "centroid": [
-        77.72,
+        95.45,
         59.593
       ],
       "has_geometry": true

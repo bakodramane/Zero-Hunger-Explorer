@@ -1,0 +1,6 @@
+geo_id,parent_id,level,name_en,name_fr,boundary_vintage
+SYN-NAT,,admin0,Republic of Agraria (Synthetic),République d'Agraria (Synthétique),SYN-2025
+SYN-R01,SYN-NAT,admin1,Northern Plateau (Synthetic),Plateau Nord (Synthétique),SYN-2025
+SYN-R02,SYN-NAT,admin1,Sahel Basin (Synthetic),Bassin Sahélien (Synthétique),SYN-2025
+SYN-R03,SYN-NAT,admin1,River Valley (Synthetic),Vallée Fluviale (Synthétique),SYN-2025
+SYN-R04,SYN-NAT,admin1,Coastal District (Synthetic),District Côtier (Synthétique),SYN-2025

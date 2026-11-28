@@ -52,6 +52,8 @@ export function AccessibleTableView({
         if (!q) return true;
         return (
           item.name.toLowerCase().includes(q) ||
+          item.geo.name_en.toLowerCase().includes(q) ||
+          item.geo.name_fr.toLowerCase().includes(q) ||
           (item.geo.iso3 || '').toLowerCase().includes(q) ||
           item.geo.m49.includes(q)
         );

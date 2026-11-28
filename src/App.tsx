@@ -88,7 +88,9 @@ export function App() {
   const [compareIds, setCompareIds] = useState<string[]>(init.compareIds);
   const [activeBinFilter, setActiveBinFilter] = useState<number | 'censored' | 'nodata' | null>(null);
   const [isPlaying, setIsPlaying] = useState<boolean>(false);
-  const [leftPanelOpen, setLeftPanelOpen] = useState<boolean>(true);
+  const [leftPanelOpen, setLeftPanelOpen] = useState<boolean>(() =>
+    typeof window !== 'undefined' ? window.innerWidth > 900 : true
+  );
   const [mobileNavOpen, setMobileNavOpen] = useState<boolean>(false);
 
   const [manifest, setManifest] = useState<DataManifest | null>(null);

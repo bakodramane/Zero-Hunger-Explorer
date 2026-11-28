@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import maplibregl from 'maplibre-gl';
+import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { Maximize2, Minus, Plus, RotateCcw } from 'lucide-react';
 import type {
@@ -103,6 +103,7 @@ export function AtlasMap({
 }: AtlasMapProps) {
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
+  const [mapReady, setMapReady] = useState(false);
   const [hover, setHover] = useState<HoverState | null>(null);
   const [webglFailed, setWebglFailed] = useState(false);
   const [svgZoom, setSvgZoom] = useState(1);
@@ -280,31 +281,27 @@ export function AtlasMap({
           onSelectGeo(String(feat.properties.m49));
         }
       });
+
+      setMapReady(true);
     });
 
     return () => {
+      setMapReady(false);
       map.remove();
       mapRef.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [useSvg, compact]);
 
-  // Update GeoJSON sources smoothly whenever indicator/period/selection changes
+  // Update GeoJSON sources smoothly whenever indicator/period/selection changes or map finishes loading
   useEffect(() => {
     const map = mapRef.current;
-    if (!map || useSvg) return;
-    const updateSources = () => {
-      const src = map.getSource('countries') as maplibregl.GeoJSONSource | undefined;
-      if (src) src.setData(enrichedGeoJson);
-      const sym = map.getSource('human-symbols') as maplibregl.GeoJSONSource | undefined;
-      if (sym) sym.setData(symbolPointsGeoJson);
-    };
-    if (map.isStyleLoaded()) {
-      updateSources();
-    } else {
-      map.once('load', updateSources);
-    }
-  }, [enrichedGeoJson, symbolPointsGeoJson, useSvg]);
+    if (!map || useSvg || !mapReady) return;
+    const src = map.getSource('countries') as maplibregl.GeoJSONSource | undefined;
+    if (src) src.setData(enrichedGeoJson);
+    const sym = map.getSource('human-symbols') as maplibregl.GeoJSONSource | undefined;
+    if (sym) sym.setData(symbolPointsGeoJson);
+  }, [enrichedGeoJson, symbolPointsGeoJson, useSvg, mapReady]);
 
   // Fly to selected country when user clicks search or story step
   useEffect(() => {

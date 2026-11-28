@@ -92,6 +92,35 @@ if (!m49Records['732']) {
   m49Records['732'] = { m49: '732', iso3: 'ESH', iso2: 'EH', name_en: 'Western Sahara', name_fr: 'Sahara occidental' };
 }
 
+function unwrapRing(ring) {
+  // Keep antimeridian-crossing rings (e.g. Fiji, Chukotka) coherent on one side of ±180°
+  // so MapLibre never draws a horizontal streak across the globe.
+  if (!ring.length) return ring;
+  let crosses = false;
+  for (let i = 1; i < ring.length; i++) {
+    if (Math.abs(ring[i][0] - ring[i - 1][0]) > 180) {
+      crosses = true;
+      break;
+    }
+  }
+  if (!crosses) return ring;
+  return ring.map(([lon, lat]) => [lon < 0 ? lon + 360 : lon, lat]);
+}
+
+function fixAntimeridian(geometry) {
+  if (!geometry) return geometry;
+  if (geometry.type === 'Polygon') {
+    return { type: 'Polygon', coordinates: geometry.coordinates.map(unwrapRing) };
+  }
+  if (geometry.type === 'MultiPolygon') {
+    return {
+      type: 'MultiPolygon',
+      coordinates: geometry.coordinates.map((poly) => poly.map(unwrapRing)),
+    };
+  }
+  return geometry;
+}
+
 // Convert TopoJSON to GeoJSON, excluding Antarctica (010) from analytical view
 const fc = topojson.feature(worldTopo, worldTopo.objects.countries);
 const features = [];
@@ -102,7 +131,8 @@ for (const feat of fc.features) {
   if (!rawId || rawId === '010') continue; // Exclude Antarctica from analytical choropleth
 
   const ref = m49Records[rawId];
-  const centroid = featureCentroid(feat.geometry);
+  const cleanGeometry = fixAntimeridian(feat.geometry);
+  const centroid = featureCentroid(cleanGeometry);
   geometryM49Set.add(rawId);
 
   features.push({
@@ -116,7 +146,7 @@ for (const feat of fc.features) {
       centroid_lon: centroid[0],
       centroid_lat: centroid[1],
     },
-    geometry: feat.geometry,
+    geometry: cleanGeometry,
   });
 
   if (ref) {
