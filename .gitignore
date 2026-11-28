@@ -18,6 +18,7 @@ build/
 coverage/
 playwright-report/
 test-results/
+*.tsbuildinfo
 
 # Large raw/cached/intermediate data (reproducible via pipeline commands)
 data/raw/
