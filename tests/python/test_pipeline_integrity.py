@@ -11,7 +11,7 @@ import zipfile
 import pandas as pd
 import pytest
 
-from pipelines.acquisition.faostat_adapter import get_faostat_mode
+from pipelines.acquisition.faostat_adapter import authenticate_faostat_api, get_faostat_mode
 from pipelines.acquisition.ipc_adapter import check_ipc_access
 from pipelines.common import (
     MANIFESTS_DIR,
@@ -80,14 +80,53 @@ def test_safe_extract_zip_allows_clean_archive(tmp_path: pathlib.Path) -> None:
 def test_faostat_mode_fallback_without_credentials(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.delenv("FAOSTAT_API_TOKEN", raising=False)
     monkeypatch.delenv("FAOSTAT_API_KEY", raising=False)
+    monkeypatch.delenv("FAOSTAT_USERNAME", raising=False)
+    monkeypatch.delenv("FAOSTAT_PASSWORD", raising=False)
     monkeypatch.setenv("FAOSTAT_DATA_MODE", "auto")
     mode = get_faostat_mode()
     assert mode["effective_mode"] == "bulk"
     assert mode["has_api_token"] is False
+    assert mode["has_login_credentials"] is False
 
     monkeypatch.setenv("FAOSTAT_DATA_MODE", "api")
     mode_api = get_faostat_mode()
     assert mode_api["effective_mode"] == "bulk_fallback_missing_credentials"
+
+
+def test_faostat_cognito_login_mode_and_host_guard(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv("FAOSTAT_API_TOKEN", raising=False)
+    monkeypatch.delenv("FAOSTAT_API_KEY", raising=False)
+    monkeypatch.setenv("FAOSTAT_USERNAME", "dev@example.org")
+    monkeypatch.setenv("FAOSTAT_PASSWORD", "test-only-placeholder")
+    monkeypatch.setenv("FAOSTAT_DATA_MODE", "auto")
+
+    mode = get_faostat_mode()
+    assert mode["effective_mode"] == "api_and_bulk"
+    assert mode["has_login_credentials"] is True
+    # Ensure credentials never appear in metadata dictionary
+    assert "dev@example.org" not in json.dumps(mode)
+    assert "test-only-placeholder" not in json.dumps(mode)
+
+    # Unapproved host must be blocked before any credential is sent
+    tok, meta = authenticate_faostat_api("https://evil.example.com/api/v1/")
+    assert tok is None
+    assert meta["auth_status"] == "blocked_unapproved_host"
+
+    # Mock successful Cognito login against approved host
+    class DummyResp:
+        status_code = 200
+
+        def json(self) -> dict[str, object]:
+            return {"AuthenticationResult": {"AccessToken": "jwt-sample-token", "ExpiresIn": 3600}}
+
+    import pipelines.acquisition.faostat_adapter as fa_mod
+
+    monkeypatch.setattr(fa_mod.requests, "post", lambda *a, **kw: DummyResp())
+    tok_ok, meta_ok = authenticate_faostat_api("https://faostatservices.fao.org/api/v1/")
+    assert tok_ok == "jwt-sample-token"
+    assert meta_ok["auth_method"] == "cognito_login"
+    assert meta_ok["auth_status"] == "ok"
+    assert "jwt-sample-token" not in json.dumps(meta_ok)
 
 
 def test_ipc_adapter_never_fabricates_without_token(monkeypatch: pytest.MonkeyPatch) -> None:

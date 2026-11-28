@@ -12,7 +12,7 @@ SECRET_PATTERNS = [
     (re.compile(r"gh[pousr]_[A-Za-z0-9_]{20,}"), "GitHub personal/OAuth token"),
     (re.compile(r"AKIA[0-9A-Z]{16}"), "AWS access key ID"),
     (re.compile(r"-----BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY-----"), "Private key block"),
-    (re.compile(r"(?i)(FAOSTAT_API_TOKEN|FAOSTAT_API_KEY|IPC_API_TOKEN)[ \t]*=[ \t]*['\"]?[A-Za-z0-9_\-\.]{12,}"), "Hardcoded API credential"),
+    (re.compile(r"(?i)(FAOSTAT_API_TOKEN|FAOSTAT_API_KEY|FAOSTAT_PASSWORD|IPC_API_TOKEN)[ \t]*=[ \t]*['\"]?[^\s'\"]{6,}"), "Hardcoded API credential or password"),
     (re.compile(r"(?i)Authorization\s*:\s*Bearer\s+[A-Za-z0-9_\-\.]{16,}"), "Bearer token literal"),
 ]
 
