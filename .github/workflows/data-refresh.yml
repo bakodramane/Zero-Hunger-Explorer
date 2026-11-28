@@ -35,6 +35,10 @@ jobs:
       - name: Discover, download, harmonise, validate, and publish candidate snapshot
         env:
           FAOSTAT_DATA_MODE: auto
+          FAOSTAT_USERNAME: ${{ secrets.FAOSTAT_USERNAME }}
+          FAOSTAT_PASSWORD: ${{ secrets.FAOSTAT_PASSWORD }}
+          FAOSTAT_API_TOKEN: ${{ secrets.FAOSTAT_API_TOKEN }}
+          IPC_API_TOKEN: ${{ secrets.IPC_API_TOKEN }}
         run: |
           npm run data:discover
           npm run data:download
