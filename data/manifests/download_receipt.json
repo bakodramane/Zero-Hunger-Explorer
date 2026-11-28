@@ -1,0 +1,115 @@
+{
+  "downloaded_at": "2026-11-28T22:48:22Z",
+  "faostat": {
+    "retrieved_at": "2026-11-28T22:48:18Z",
+    "mode": {
+      "requested_mode": "auto",
+      "effective_mode": "bulk",
+      "has_api_token": false,
+      "has_api_key": false,
+      "api_base_url": "https://faostatservices.fao.org/api/v1/"
+    },
+    "domains": {
+      "FS": {
+        "dataset_name": "Food Security and Nutrition: Suite of Food Security Indicators",
+        "date_update": "2026-11-23T00:00:00",
+        "file_location": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip",
+        "download_meta": {
+          "url": "https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip",
+          "retrieved_at": "2026-11-28T22:48:17Z",
+          "status_code": 200,
+          "bytes": 2199068,
+          "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
+          "etag": "\"5df73328c3dba1a89531cf8696d14023\"",
+          "last_modified": "Mon, 23 Nov 2026 10:39:59 GMT",
+          "cache_hit": false
+        },
+        "extracted_files": [
+          "Food_Security_Data_E_All_Data_(Normalized).csv",
+          "Food_Security_Data_E_AreaCodes.csv",
+          "Food_Security_Data_E_Elements.csv",
+          "Food_Security_Data_E_Flags.csv",
+          "Food_Security_Data_E_ItemCodes.csv"
+        ]
+      },
+      "CAHD": {
+        "dataset_name": "Cost and Affordability of a Healthy Diet: Cost and Affordability of a Healthy Diet (CoAHD)",
+        "date_update": "2026-07-21T00:00:00",
+        "file_location": "https://bulks-faostat.fao.org/production/Cost_Affordability_Healthy_Diet_(CoAHD)_E_All_Data_(Normalized).zip",
+        "download_meta": {
+          "url": "https://bulks-faostat.fao.org/production/Cost_Affordability_Healthy_Diet_(CoAHD)_E_All_Data_(Normalized).zip",
+          "retrieved_at": "2026-11-28T22:48:17Z",
+          "status_code": 200,
+          "bytes": 88131,
+          "sha256": "299e15188c24c69a7f5d488ccaee283ef4d99bba995bc6cf095b748134d35fd3",
+          "etag": "\"de892696f8ac449d0f0c2af3172a8430\"",
+          "last_modified": "Tue, 21 Jul 2026 09:54:45 GMT",
+          "cache_hit": false
+        },
+        "extracted_files": [
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_All_Data_(Normalized).csv",
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_AreaCodes.csv",
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_Elements.csv",
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_Flags.csv",
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_ItemCodes.csv",
+          "Cost_Affordability_Healthy_Diet_(CoAHD)_E_Releases.csv"
+        ]
+      },
+      "CP": {
+        "dataset_name": "Prices: Consumer Price Indices",
+        "date_update": "2026-10-20T00:00:00",
+        "file_location": "https://bulks-faostat.fao.org/production/ConsumerPriceIndices_E_All_Data_(Normalized).zip",
+        "download_meta": {
+          "url": "https://bulks-faostat.fao.org/production/ConsumerPriceIndices_E_All_Data_(Normalized).zip",
+          "retrieved_at": "2026-11-28T22:48:18Z",
+          "status_code": 200,
+          "bytes": 2139735,
+          "sha256": "93aeb871c7c698bd04336268e8eed482bd4961621dd5e070c7ba75b288b99ec3",
+          "etag": "\"2307bdec5f5a8e7fe29424965215b17f\"",
+          "last_modified": "Tue, 20 Oct 2026 17:57:37 GMT",
+          "cache_hit": false
+        },
+        "extracted_files": [
+          "ConsumerPriceIndices_E_All_Data_(Normalized).csv",
+          "ConsumerPriceIndices_E_AreaCodes.csv",
+          "ConsumerPriceIndices_E_Elements.csv",
+          "ConsumerPriceIndices_E_Flags.csv",
+          "ConsumerPriceIndices_E_ItemCodes.csv"
+        ]
+      }
+    }
+  },
+  "jme": {
+    "source": "UNICEF_WHO_WB_JME",
+    "retrieved_at": "2026-11-28T22:48:22Z",
+    "indicators": [
+      "NT_ANT_HAZ_NE2_MOD",
+      "NT_ANT_WHZ_PO2_MOD",
+      "NT_ANT_WHZ_NE2",
+      "NT_ANT_WHZ_NE3"
+    ],
+    "period_range": "2000-2025",
+    "download_meta": {
+      "url": "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,NUTRITION,1.0/.NT_ANT_HAZ_NE2_MOD+NT_ANT_WHZ_PO2_MOD+NT_ANT_WHZ_NE2+NT_ANT_WHZ_NE3._T._T._T._T._T._T.?format=csv&startPeriod=2000&endPeriod=2025",
+      "retrieved_at": "2026-11-28T22:48:22Z",
+      "status_code": 200,
+      "bytes": 7029839,
+      "sha256": "d39f076aa4c4e23d43189ba5abba3b2653fc9adb875111ee2058df74e9c5bd0d",
+      "etag": null,
+      "last_modified": null,
+      "cache_hit": false
+    },
+    "local_file": "unicef_jme_nutrition.csv"
+  },
+  "ipc": {
+    "source": "IPC_CH",
+    "status": "auth_required",
+    "has_token": false,
+    "checked_at": "2026-11-28T22:48:22Z",
+    "official_portal": "https://www.ipcinfo.org/",
+    "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
+    "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",
+    "message": "IPC API requires an officially issued IPC_API_TOKEN (HTTP 401 without credentials). Zero Hunger Explorer does not fabricate or infer IPC phases from PoU/FIES.",
+    "analyses_count": 0
+  }
+}

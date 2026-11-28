@@ -1,0 +1,53 @@
+name: CI — Validate, Test & Build
+
+on:
+  push:
+    branches: ['main', 'feat/**']
+  pull_request:
+    branches: ['main']
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests httpx pandas pyarrow jsonschema pytest
+
+      - name: Scan for accidental secrets or oversized files
+        run: python scripts/check_secrets.py
+
+      - name: Run Python pipeline unit and national template validator tests
+        run: |
+          python -m pytest tests/python -v -k "not test_real_validated_release_integrity"
+          python pipelines/country_observatory/validate_national.py \
+            --observations templates/country_observatory/synthetic_example/synthetic_observations.csv \
+            --geographies templates/country_observatory/synthetic_example/synthetic_geographies.csv
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: Typecheck, lint, unit tests, and production build
+        run: |
+          npm run typecheck
+          npm run lint
+          npm run test
+          npm run build

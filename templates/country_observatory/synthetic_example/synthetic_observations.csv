@@ -1,0 +1,6 @@
+geo_id,indicator_id,period_start,period_end,value,unit,sex,age_group,residence,denominator,estimate_type,standard_error,ci_lower,ci_upper,cv,unweighted_n,disclosure_status,source_id,release_id,note
+SYN-R01,fies_mod_sev_pct,2025-01-01,2025-12-31,34.2,%,total,total,total,1450000,direct_survey,1.8,30.7,37.7,5.3,1240,approved,SYNTHETIC_NSO_SURVEY,SYN-2025-v1,SYNTHETIC TRAINING EXAMPLE ONLY
+SYN-R02,fies_mod_sev_pct,2025-01-01,2025-12-31,48.6,%,total,total,total,980000,direct_survey,2.4,43.9,53.3,4.9,980,approved,SYNTHETIC_NSO_SURVEY,SYN-2025-v1,SYNTHETIC TRAINING EXAMPLE ONLY
+SYN-R03,fies_mod_sev_pct,2025-01-01,2025-12-31,29.5,%,total,total,rural,410000,sae_model_based,3.1,23.4,35.6,10.5,145,approved,SYNTHETIC_NSO_SAE,SYN-2025-v1,Model-based Small Area Estimate (SAE) — see validation annex
+SYN-R04,fies_mod_sev_pct,2025-01-01,2025-12-31,,%,total,total,urban,52000,direct_survey,,,,,18,suppressed_small_n,SYNTHETIC_NSO_SURVEY,SYN-2025-v1,Suppressed per national disclosure rule (small unweighted sample)
+SYN-R01,stunting_u5_pct,2025-01-01,2025-12-31,21.4,%_u5,total,0-59m,total,215000,direct_survey,1.5,18.5,24.3,7.0,640,approved,SYNTHETIC_NSO_SMART,SYN-2025-v1,SYNTHETIC TRAINING EXAMPLE ONLY

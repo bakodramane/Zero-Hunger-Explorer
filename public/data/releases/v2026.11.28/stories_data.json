@@ -1,0 +1,320 @@
+[
+  {
+    "story_id": "geography_of_chronic_hunger",
+    "verified_facts": {
+      "world_pou_pct": {
+        "indicator_id": "pou_3yr_pct",
+        "period_id": "2023-2025",
+        "period_type": "3-year average",
+        "value": 8.1,
+        "value_raw": "8.1",
+        "unit_id": "pct",
+        "source_id": "faostat_fs",
+        "release_id": "2026-11-23",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2022-2024",
+        "previous_value": 8.4,
+        "baseline_period_id": "2000-2002",
+        "baseline_value": 13.0
+      },
+      "world_pou_millions": {
+        "indicator_id": "pou_3yr_millions",
+        "period_id": "2023-2025",
+        "period_type": "3-year average",
+        "value": 663.3,
+        "value_raw": "663.3",
+        "unit_id": "millions",
+        "source_id": "faostat_fs",
+        "release_id": "2026-11-23",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2022-2024",
+        "previous_value": 677.6,
+        "baseline_period_id": "2000-2002",
+        "baseline_value": 813.2
+      },
+      "ssa_pou": {
+        "geo_id": "202",
+        "name_en": "Sub-Saharan Africa",
+        "name_fr": "Afrique subsaharienne",
+        "period": "2023-2025",
+        "value": 22.3
+      },
+      "southern_asia_pou": {
+        "geo_id": "034",
+        "name_en": "Southern Asia",
+        "name_fr": "Asie du Sud",
+        "period": "2023-2025",
+        "value": 10.6
+      },
+      "lac_pou": {
+        "geo_id": "419",
+        "name_en": "Latin America and the Caribbean",
+        "name_fr": "Amérique latine et Caraïbes",
+        "period": "2023-2025",
+        "value": 5.1
+      },
+      "world_fies_pct": {
+        "indicator_id": "fies_mod_sev_3yr_pct",
+        "period_id": "2023-2025",
+        "period_type": "3-year average",
+        "value": 26.8,
+        "value_raw": "26.8",
+        "unit_id": "pct",
+        "source_id": "faostat_fs",
+        "release_id": "2026-11-23",
+        "uncertainty_lower": 26.3,
+        "uncertainty_upper": 27.3,
+        "previous_period_id": "2022-2024",
+        "previous_value": 27.4,
+        "baseline_period_id": "2014-2016",
+        "baseline_value": 21.6
+      },
+      "world_fies_millions": {
+        "indicator_id": "fies_mod_sev_3yr_millions",
+        "period_id": "2023-2025",
+        "period_type": "3-year average",
+        "value": 2185.7,
+        "value_raw": "2185.7",
+        "unit_id": "millions",
+        "source_id": "faostat_fs",
+        "release_id": "2026-11-23",
+        "uncertainty_lower": 2145.7,
+        "uncertainty_upper": 2225.6,
+        "previous_period_id": "2022-2024",
+        "previous_value": 2218.7,
+        "baseline_period_id": "2014-2016",
+        "baseline_value": 1612.1
+      }
+    }
+  },
+  {
+    "story_id": "supply_vs_access",
+    "verified_facts": {
+      "common_period": "2023-2025",
+      "paradox_count": 39,
+      "total_matched_countries": 99,
+      "examples": [
+        {
+          "geo_id": "004",
+          "name_en": "Afghanistan",
+          "name_fr": "Afghanistan",
+          "des_pct": 108.0,
+          "pou_pct": 27.8,
+          "period": "2023-2025"
+        },
+        {
+          "geo_id": "694",
+          "name_en": "Sierra Leone",
+          "name_fr": "Sierra Leone",
+          "des_pct": 106.0,
+          "pou_pct": 25.3,
+          "period": "2023-2025"
+        },
+        {
+          "geo_id": "454",
+          "name_en": "Malawi",
+          "name_fr": "Malawi",
+          "des_pct": 114.0,
+          "pou_pct": 24.5,
+          "period": "2023-2025"
+        },
+        {
+          "geo_id": "266",
+          "name_en": "Gabon",
+          "name_fr": "Gabon",
+          "des_pct": 114.0,
+          "pou_pct": 23.3,
+          "period": "2023-2025"
+        },
+        {
+          "geo_id": "646",
+          "name_en": "Rwanda",
+          "name_fr": "Rwanda",
+          "des_pct": 109.0,
+          "pou_pct": 22.6,
+          "period": "2023-2025"
+        },
+        {
+          "geo_id": "566",
+          "name_en": "Nigeria",
+          "name_fr": "Nigéria",
+          "des_pct": 109.0,
+          "pou_pct": 22.2,
+          "period": "2023-2025"
+        }
+      ]
+    }
+  },
+  {
+    "story_id": "healthy_diet_affordability",
+    "verified_facts": {
+      "world_pua_pct": {
+        "indicator_id": "coahd_unaffordability_pct",
+        "period_id": "2025",
+        "period_type": "annual",
+        "value": 32.7,
+        "value_raw": "32.7",
+        "unit_id": "pct",
+        "source_id": "faostat_cahd",
+        "release_id": "7S2026 (July 2026 (SOFI report))",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2024",
+        "previous_value": 34.3,
+        "baseline_period_id": "2017",
+        "baseline_value": 41.0
+      },
+      "world_nua_millions": {
+        "indicator_id": "coahd_unaffordability_millions",
+        "period_id": "2025",
+        "period_type": "annual",
+        "value": 2692.1,
+        "value_raw": "2692.1",
+        "unit_id": "millions",
+        "source_id": "faostat_cahd",
+        "release_id": "7S2026 (July 2026 (SOFI report))",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2024",
+        "previous_value": 2801.0,
+        "baseline_period_id": "2017",
+        "baseline_value": 3135.5
+      },
+      "world_cohd_ppp": {
+        "indicator_id": "coahd_cost_ppp",
+        "period_id": "2025",
+        "period_type": "annual",
+        "value": 4.28,
+        "value_raw": "4.28",
+        "unit_id": "ppp_int_usd_day",
+        "source_id": "faostat_cahd",
+        "release_id": "7S2026 (July 2026 (SOFI report))",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2024",
+        "previous_value": 4.2,
+        "baseline_period_id": "2017",
+        "baseline_value": 2.94
+      },
+      "africa_pua": {
+        "geo_id": "002",
+        "name_en": "Africa",
+        "name_fr": "Afrique",
+        "period": "2025",
+        "value": 66.6
+      },
+      "asia_pua": {
+        "geo_id": "142",
+        "name_en": "Asia",
+        "name_fr": "Asie",
+        "period": "2025",
+        "value": 28.9
+      },
+      "lac_pua": {
+        "geo_id": "419",
+        "name_en": "Latin America and the Caribbean",
+        "name_fr": "Amérique latine et Caraïbes",
+        "period": "2025",
+        "value": 25.7
+      },
+      "europe_pua": {
+        "geo_id": "150",
+        "name_en": "Europe",
+        "name_fr": "Europe",
+        "period": "2025",
+        "value": 8.2
+      }
+    }
+  },
+  {
+    "story_id": "child_malnutrition_double_burden",
+    "verified_facts": {
+      "world_stunting": {
+        "indicator_id": "jme_stunting_u5_pct",
+        "period_id": "2024",
+        "period_type": "annual_modelled",
+        "value": 23.23,
+        "value_raw": "23.225",
+        "unit_id": "pct_u5",
+        "source_id": "unicef_who_wb_jme",
+        "release_id": "JME_SDMX_2025_2026",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2023",
+        "previous_value": 22.92,
+        "baseline_period_id": "2000",
+        "baseline_value": 33.15
+      },
+      "world_overweight": {
+        "indicator_id": "jme_overweight_u5_pct",
+        "period_id": "2024",
+        "period_type": "annual_modelled",
+        "value": 5.47,
+        "value_raw": "5.4692",
+        "unit_id": "pct_u5",
+        "source_id": "unicef_who_wb_jme",
+        "release_id": "JME_SDMX_2025_2026",
+        "uncertainty_lower": null,
+        "uncertainty_upper": null,
+        "previous_period_id": "2023",
+        "previous_value": 5.31,
+        "baseline_period_id": "2000",
+        "baseline_value": 5.28
+      },
+      "double_burden_count": 11,
+      "total_matched_countries": 161,
+      "examples": [
+        {
+          "geo_id": "598",
+          "name_en": "Papua New Guinea",
+          "name_fr": "Papouasie-Nouvelle-Guinée",
+          "stunting_pct": 47.6,
+          "overweight_pct": 18.5,
+          "period": "2024"
+        },
+        {
+          "geo_id": "120",
+          "name_en": "Cameroon",
+          "name_fr": "Cameroun",
+          "stunting_pct": 27.2,
+          "overweight_pct": 13.6,
+          "period": "2024"
+        },
+        {
+          "geo_id": "710",
+          "name_en": "South Africa",
+          "name_fr": "Afrique du Sud",
+          "stunting_pct": 24.4,
+          "overweight_pct": 12.8,
+          "period": "2024"
+        },
+        {
+          "geo_id": "072",
+          "name_en": "Botswana",
+          "name_fr": "Botswana",
+          "stunting_pct": 21.0,
+          "overweight_pct": 11.5,
+          "period": "2024"
+        },
+        {
+          "geo_id": "760",
+          "name_en": "Syrian Arab Republic",
+          "name_fr": "Syrie",
+          "stunting_pct": 23.5,
+          "overweight_pct": 11.0,
+          "period": "2024"
+        },
+        {
+          "geo_id": "704",
+          "name_en": "Vietnam",
+          "name_fr": "Vietnam",
+          "stunting_pct": 19.2,
+          "overweight_pct": 10.5,
+          "period": "2024"
+        }
+      ]
+    }
+  }
+]

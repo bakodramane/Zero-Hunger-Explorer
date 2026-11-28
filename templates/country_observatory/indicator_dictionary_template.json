@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "observatory_type": "national_template",
+  "disclaimer": "Template for NSO/ministry approved aggregate publication. Populate locally; never commit microdata.",
+  "indicators": [
+    {
+      "indicator_id": "fies_mod_sev_pct",
+      "official_code": "NAT_FIES_MOD_SEV",
+      "labels": {
+        "en": "Moderate or severe food insecurity (National FIES)",
+        "fr": "Insécurité alimentaire modérée ou grave (FIES nationale)"
+      },
+      "universe": "Resident household population",
+      "estimand": "Design-weighted prevalence calibrated on FIES global reference scale",
+      "precision_policy": {
+        "max_recommended_cv_pct": 20.0,
+        "require_ci": true,
+        "minimum_domain_level": "admin1"
+      },
+      "allowable_disaggregations": ["total", "residence", "sex"],
+      "publication_status": "requires_nso_signoff"
+    }
+  ]
+}

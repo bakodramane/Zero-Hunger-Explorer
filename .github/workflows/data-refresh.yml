@@ -1,0 +1,56 @@
+name: Data Refresh Candidate (Manual / Optional Monthly)
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Monthly check on the 1st of each month at 04:00 UTC (does not auto-merge)
+    - cron: '0 4 1 * *'
+
+permissions:
+  contents: read
+
+jobs:
+  refresh-candidate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: |
+          pip install requests httpx pandas pyarrow jsonschema pytest
+          npm ci
+
+      - name: Discover, download, harmonise, validate, and publish candidate snapshot
+        env:
+          FAOSTAT_DATA_MODE: auto
+        run: |
+          npm run data:discover
+          npm run data:download
+          npm run data:prepare
+          npm run data:validate
+          npm run data:publish
+          python -m pytest tests/python -v
+          python scripts/check_secrets.py
+
+      - name: Upload candidate validation report for human review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-refresh-candidate-report
+          path: |
+            docs/DATA_VALIDATION_REPORT.md
+            data/manifests/validation_report.json
+            public/data/manifest.json
+          retention-days: 30

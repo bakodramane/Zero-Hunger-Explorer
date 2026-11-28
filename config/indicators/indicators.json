@@ -1,0 +1,840 @@
+{
+  "schema_version": "1.0.0",
+  "indicators": [
+    {
+      "indicator_id": "pou_3yr_pct",
+      "theme_id": "chronic_hunger",
+      "official_code": "210041",
+      "sdg_code": "2.1.1",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210041",
+      "source_element_code": "6121",
+      "paired_count_indicator_id": "pou_3yr_millions",
+      "labels": {
+        "en": "Prevalence of undernourishment (PoU, 3-year average)",
+        "fr": "Prévalence de la sous-alimentation (PoU, moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Chronic hunger (PoU)",
+        "fr": "Sous-alimentation (PoU)"
+      },
+      "short_definition": {
+        "en": "Estimated proportion of the population whose habitual dietary energy consumption is insufficient to maintain a normal, active and healthy life.",
+        "fr": "Proportion estimée de la population dont l'apport énergétique alimentaire habituel est insuffisant pour mener une vie normale, active et saine."
+      },
+      "full_definition": {
+        "en": "SDG 2.1.1 models the probability that a randomly selected individual from the population consumes an amount of calories below the Minimum Dietary Energy Requirement (MDER), published as 3-year moving averages at country level to reduce short-term estimation noise.",
+        "fr": "L'ODD 2.1.1 modélise la probabilité qu'un individu choisi au hasard consomme moins que le besoin énergétique alimentaire minimal (BEAM). Publié en moyennes mobiles sur 3 ans au niveau national."
+      },
+      "caveat": {
+        "en": "PoU measures habitual population-level dietary energy inadequacy, not acute starvation or individual hunger counts. Values below 2.5% are published as censored '<2.5' and excluded from exact ranks. Overlapping 3-year windows are not independent annual observations.",
+        "fr": "La PoU mesure l'insuffisance énergétique habituelle au niveau de la population, non une famine aiguë. Les valeurs inférieures à 2,5 % sont censurées ('<2.5') et exclues des classements exacts. Les fenêtres triennales se chevauchent."
+      },
+      "unit_id": "pct",
+      "unit_label": { "en": "% of total population", "fr": "% de la population totale" },
+      "population_universe": { "en": "Total resident population", "fr": "Population résidente totale" },
+      "numerator_desc": "Estimated undernourished population",
+      "denominator_desc": "Total population (UN WPP aligned)",
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "parametric_modelled_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": false,
+      "has_censoring": true,
+      "censoring_note": "<2.5 indicates prevalence below FAO's 2.5% reporting threshold.",
+      "official_thresholds": [2.5, 5, 15, 25, 35],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "amber_earth",
+        "breaks": [2.5, 5, 10, 20, 35],
+        "colors": ["#fef3c7", "#fcd34d", "#f59e0b", "#d97706", "#9a3412", "#5c1d0c"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "pou_3yr_millions",
+      "theme_id": "chronic_hunger",
+      "official_code": "210011",
+      "sdg_code": "2.1.1",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210011",
+      "source_element_code": "6132",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Number of people undernourished (3-year average)",
+        "fr": "Nombre de personnes sous-alimentées (moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Undernourished people",
+        "fr": "Personnes sous-alimentées"
+      },
+      "short_definition": {
+        "en": "Published estimated number of undernourished people in millions (3-year moving average).",
+        "fr": "Nombre estimé de personnes sous-alimentées en millions (moyenne mobile sur 3 ans)."
+      },
+      "full_definition": {
+        "en": "Direct FAOSTAT published counts in millions aligned with the PoU prevalence series. Values below 0.1 million are published as '<0.1'. Never recalculate from rounded prevalence when published counts exist.",
+        "fr": "Effectifs publiés directement par FAOSTAT en millions, alignés sur la PoU. Les valeurs inférieures à 0,1 million sont publiées sous forme '<0.1'."
+      },
+      "caveat": {
+        "en": "Represents population-level estimated headcount of habitual dietary energy inadequacy. Censored '<0.1' values are retained verbatim.",
+        "fr": "Représente l'effectif estimé d'insuffisance énergétique habituelle. Les valeurs censurées '<0.1' sont conservées telles quelles."
+      },
+      "unit_id": "millions",
+      "unit_label": { "en": "million people", "fr": "millions de personnes" },
+      "population_universe": { "en": "Total resident population", "fr": "Population résidente totale" },
+      "numerator_desc": "Published undernourished count (millions)",
+      "denominator_desc": null,
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "parametric_modelled_estimate",
+      "value_domain": { "min": 0, "max": null },
+      "decimals": 1,
+      "has_uncertainty": false,
+      "has_censoring": true,
+      "censoring_note": "<0.1 indicates fewer than 100,000 undernourished people.",
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "amber_earth",
+        "breaks": [0.5, 2, 10, 30, 100],
+        "colors": ["#fef3c7", "#fcd34d", "#f59e0b", "#d97706", "#9a3412", "#5c1d0c"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "fies_mod_sev_3yr_pct",
+      "theme_id": "food_insecurity_fies",
+      "official_code": "210091",
+      "sdg_code": "2.1.2",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210091",
+      "source_element_code": "6121",
+      "ci_lower_element_code": "61211",
+      "ci_upper_element_code": "61212",
+      "paired_count_indicator_id": "fies_mod_sev_3yr_millions",
+      "labels": {
+        "en": "Moderate or severe food insecurity (FIES, 3-year average)",
+        "fr": "Insécurité alimentaire modérée ou grave (FIES, moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Moderate or severe FIES",
+        "fr": "FIES modérée ou grave"
+      },
+      "short_definition": {
+        "en": "Percentage of the total population experiencing moderate or severe constraints in accessing adequate food over the past 12 months (SDG 2.1.2).",
+        "fr": "Pourcentage de la population totale confrontée à une insécurité alimentaire modérée ou grave au cours des 12 derniers mois (ODD 2.1.2)."
+      },
+      "full_definition": {
+        "en": "Measured using the Food Insecurity Experience Scale (FIES) calibrated against the global reference scale. Includes both people facing moderate food insecurity (compromising diet quality/variety or skipping meals) and those facing severe food insecurity (running out of food or going a full day without eating).",
+        "fr": "Mesurée à l'aide de l'échelle FIES calibrée sur la référence mondiale. Inclut les personnes en insécurité alimentaire modérée et celles en insécurité grave."
+      },
+      "caveat": {
+        "en": "FIES measures self-reported experiences of constrained food access, not caloric intake (PoU) or child anthropometry (JME). Severe food insecurity is a subset of moderate-or-severe; never add the two series. Published confidence intervals reflect sampling and measurement uncertainty.",
+        "fr": "La FIES mesure les expériences déclarées d'accès limité à la nourriture, non l'apport calorique ni l'anthropométrie. L'insécurité grave est un sous-ensemble de l'insécurité modérée ou grave : ne jamais les additionner."
+      },
+      "unit_id": "pct",
+      "unit_label": { "en": "% of total population", "fr": "% de la population totale" },
+      "population_universe": { "en": "Total population (calibrated from adult/household surveys)", "fr": "Population totale (calibrée à partir d'enquêtes)" },
+      "numerator_desc": "Estimated moderately or severely food-insecure population",
+      "denominator_desc": "Total population",
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total", "sex_adult"],
+      "method_type": "rasch_calibrated_survey_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": false,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "teal_depth",
+        "breaks": [10, 20, 35, 50, 70],
+        "colors": ["#ccfbf1", "#5eead4", "#14b8a6", "#0f766e", "#115e59", "#134e4a"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "fies_mod_sev_3yr_millions",
+      "theme_id": "food_insecurity_fies",
+      "official_code": "210081",
+      "sdg_code": "2.1.2",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210081",
+      "source_element_code": "6132",
+      "ci_lower_element_code": "61321",
+      "ci_upper_element_code": "61322",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Number of moderately or severely food insecure people (3-year average)",
+        "fr": "Nombre de personnes en insécurité alimentaire modérée ou grave (moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Moderately/severely food insecure people",
+        "fr": "Personnes en insécurité modérée/grave"
+      },
+      "short_definition": {
+        "en": "Published estimated number of people experiencing moderate or severe food insecurity, in millions.",
+        "fr": "Nombre estimé de personnes en insécurité alimentaire modérée ou grave, en millions."
+      },
+      "full_definition": {
+        "en": "Published FAOSTAT FIES headcount in millions with 95% confidence bounds where available. Includes severely food insecure individuals as a subset.",
+        "fr": "Effectif FIES publié par FAOSTAT en millions avec intervalles de confiance à 95 % lorsque disponibles."
+      },
+      "caveat": {
+        "en": "Never add severe food insecurity counts to moderate-or-severe counts.",
+        "fr": "Ne jamais additionner les effectifs d'insécurité grave à ceux d'insécurité modérée ou grave."
+      },
+      "unit_id": "millions",
+      "unit_label": { "en": "million people", "fr": "millions de personnes" },
+      "population_universe": { "en": "Total population", "fr": "Population totale" },
+      "numerator_desc": "Published FIES moderate-or-severe count (millions)",
+      "denominator_desc": null,
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "rasch_calibrated_survey_estimate",
+      "value_domain": { "min": 0, "max": null },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": true,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "teal_depth",
+        "breaks": [1, 5, 15, 40, 100],
+        "colors": ["#ccfbf1", "#5eead4", "#14b8a6", "#0f766e", "#115e59", "#134e4a"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "fies_sev_3yr_pct",
+      "theme_id": "food_insecurity_fies",
+      "official_code": "210401",
+      "sdg_code": "2.1.2",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210401",
+      "source_element_code": "6121",
+      "ci_lower_element_code": "61211",
+      "ci_upper_element_code": "61212",
+      "paired_count_indicator_id": "fies_sev_3yr_millions",
+      "labels": {
+        "en": "Severe food insecurity (FIES, 3-year average)",
+        "fr": "Insécurité alimentaire grave (FIES, moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Severe FIES",
+        "fr": "FIES grave"
+      },
+      "short_definition": {
+        "en": "Percentage of the total population experiencing severe food insecurity — running out of food or going an entire day without eating (subset of moderate-or-severe).",
+        "fr": "Pourcentage de la population totale en insécurité alimentaire grave — manque de nourriture ou journée entière sans manger (sous-ensemble de modérée ou grave)."
+      },
+      "full_definition": {
+        "en": "Subset of SDG 2.1.2 representing the most extreme end of the FIES severity continuum. Must always be less than or equal to moderate-or-severe prevalence (within rounding tolerance).",
+        "fr": "Sous-ensemble de l'ODD 2.1.2 représentant le niveau le plus sévère de l'échelle FIES. Toujours inférieur ou égal à l'insécurité modérée ou grave."
+      },
+      "caveat": {
+        "en": "Subset of moderate-or-severe food insecurity; never sum them. Distinct from IPC Phase 3+ acute food insecurity.",
+        "fr": "Sous-ensemble de l'insécurité modérée ou grave ; ne jamais les additionner. Distinct de la phase 3+ IPC."
+      },
+      "unit_id": "pct",
+      "unit_label": { "en": "% of total population", "fr": "% de la population totale" },
+      "population_universe": { "en": "Total population", "fr": "Population totale" },
+      "numerator_desc": "Estimated severely food-insecure population",
+      "denominator_desc": "Total population",
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total", "sex_adult"],
+      "method_type": "rasch_calibrated_survey_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": true,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "teal_deep",
+        "breaks": [2.5, 5, 10, 20, 35],
+        "colors": ["#e0f2fe", "#7dd3fc", "#0284c7", "#0369a1", "#075985", "#0c4a6e"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "fies_sev_3yr_millions",
+      "theme_id": "food_insecurity_fies",
+      "official_code": "210071",
+      "sdg_code": "2.1.2",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210071",
+      "source_element_code": "6132",
+      "ci_lower_element_code": "61321",
+      "ci_upper_element_code": "61322",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Number of severely food insecure people (3-year average)",
+        "fr": "Nombre de personnes en insécurité alimentaire grave (moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Severely food insecure people",
+        "fr": "Personnes en insécurité grave"
+      },
+      "short_definition": {
+        "en": "Published estimated number of severely food insecure people, in millions (subset of moderate-or-severe).",
+        "fr": "Nombre estimé de personnes en insécurité alimentaire grave, en millions."
+      },
+      "full_definition": {
+        "en": "Direct FAOSTAT published headcount for severe food insecurity with confidence intervals where provided.",
+        "fr": "Effectif publié par FAOSTAT pour l'insécurité alimentaire grave avec intervalles de confiance."
+      },
+      "caveat": {
+        "en": "Subset of moderate-or-severe headcount; never sum them.",
+        "fr": "Sous-ensemble des effectifs modérés ou graves ; ne jamais additionner."
+      },
+      "unit_id": "millions",
+      "unit_label": { "en": "million people", "fr": "millions de personnes" },
+      "population_universe": { "en": "Total population", "fr": "Population totale" },
+      "numerator_desc": "Published FIES severe count (millions)",
+      "denominator_desc": null,
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "rasch_calibrated_survey_estimate",
+      "value_domain": { "min": 0, "max": null },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": true,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "teal_deep",
+        "breaks": [0.5, 2, 5, 15, 40],
+        "colors": ["#e0f2fe", "#7dd3fc", "#0284c7", "#0369a1", "#075985", "#0c4a6e"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "coahd_cost_ppp",
+      "theme_id": "healthy_diet_affordability",
+      "official_code": "70040",
+      "sdg_code": null,
+      "source_id": "faostat_cahd",
+      "source_domain": "CAHD",
+      "source_item_code": "70040",
+      "source_element_code": "6226",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Cost of a healthy diet (PPP Int$/person/day)",
+        "fr": "Coût d'une alimentation saine (PPA $ Int./personne/jour)"
+      },
+      "short_label": {
+        "en": "Healthy diet cost (PPP)",
+        "fr": "Coût alimentation saine (PPA)"
+      },
+      "short_definition": {
+        "en": "Least-cost locally available foods meeting food-based dietary guidelines across 6 food groups, in PPP international dollars per person per day.",
+        "fr": "Coût minimal des aliments locaux répondant aux recommandations nutritionnelles (6 groupes d'aliments), en dollars internationaux PPA par personne et par jour."
+      },
+      "full_definition": {
+        "en": "Computed by FAO and the World Bank using ICP food retail prices across starchy staples, vegetables, fruits, animal-source foods, legumes/nuts/seeds, and oils/fats. Expressed in purchasing power parity (PPP) international dollars to allow cross-country comparison within a coherent release vintage.",
+        "fr": "Calculé par la FAO et la Banque mondiale à partir des prix de détail PCI sur 6 groupes d'aliments, exprimé en dollars internationaux PPA."
+      },
+      "caveat": {
+        "en": "Measures minimum economic cost of a healthy food basket, not actual diet quality or consumption. Never mix PPP international dollars with nominal local currency units (LCU). All observations reflect the July 2026 SOFI release vintage (7S2026).",
+        "fr": "Mesure le coût minimal théorique d'un panier sain, non la consommation réelle. Ne jamais mélanger PPA et monnaie locale nominale. Édition SOFI juillet 2026 (7S2026)."
+      },
+      "unit_id": "ppp_int_usd_day",
+      "unit_label": { "en": "Int$ (PPP) / person / day", "fr": "$ Int. (PPA) / personne / jour" },
+      "population_universe": { "en": "Reference adult (2,330 kcal/day healthy diet basket)", "fr": "Adulte de référence (panier sain de 2 330 kcal/jour)" },
+      "numerator_desc": "Minimum daily basket cost in PPP international dollars",
+      "denominator_desc": "Per person per day",
+      "reference_period_type": "annual",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total", "food_group"],
+      "method_type": "icp_least_cost_diet_model",
+      "value_domain": { "min": 0, "max": 25 },
+      "decimals": 2,
+      "has_uncertainty": false,
+      "has_censoring": false,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "indigo_slate",
+        "breaks": [2.5, 3.5, 4.5, 5.5, 6.5],
+        "colors": ["#eff6ff", "#bfdbfe", "#60a5fa", "#2563eb", "#1d4ed8", "#1e3a8a"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "coahd_unaffordability_pct",
+      "theme_id": "healthy_diet_affordability",
+      "official_code": "7005",
+      "sdg_code": null,
+      "source_id": "faostat_cahd",
+      "source_domain": "CAHD",
+      "source_item_code": "7005",
+      "source_element_code": "6121",
+      "paired_count_indicator_id": "coahd_unaffordability_millions",
+      "labels": {
+        "en": "Prevalence of unaffordability of a healthy diet (PUA)",
+        "fr": "Prévalence de l'inaccessibilité économique d'une alimentation saine"
+      },
+      "short_label": {
+        "en": "Unable to afford healthy diet (%)",
+        "fr": "Alimentation saine inabordable (%)"
+      },
+      "short_definition": {
+        "en": "Percentage of the population whose income falls below the cost of a healthy diet plus essential non-food expenditure.",
+        "fr": "Pourcentage de la population dont le revenu est inférieur au coût d'une alimentation saine majoré des dépenses non alimentaires essentielles."
+      },
+      "full_definition": {
+        "en": "Compares the least-cost healthy diet against World Bank Poverty and Inequality Platform (PIP) income/consumption distributions after reserving country-income-group-specific minimum non-food needs.",
+        "fr": "Compare le coût minimal d'une alimentation saine aux distributions de revenu/consommation (Banque mondiale PIP) après déduction des besoins non alimentaires essentiels."
+      },
+      "caveat": {
+        "en": "Economic affordability differs from PoU (caloric inadequacy) and FIES (self-reported food access experiences). High unaffordability can occur alongside lower PoU when households rely on cheaper starchy staples.",
+        "fr": "L'accessibilité économique diffère de la PoU et de la FIES. Une forte inaccessibilité peut coexister avec une PoU plus faible lorsque les ménages consomment surtout des féculents moins chers."
+      },
+      "unit_id": "pct",
+      "unit_label": { "en": "% of total population", "fr": "% de la population totale" },
+      "population_universe": { "en": "Total population", "fr": "Population totale" },
+      "numerator_desc": "Estimated population unable to afford a healthy diet",
+      "denominator_desc": "Total population",
+      "reference_period_type": "annual",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "income_distribution_affordability_model",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": false,
+      "has_censoring": false,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "cobalt_dusk",
+        "breaks": [5, 15, 30, 50, 75],
+        "colors": ["#eef2ff", "#c7d2fe", "#818cf8", "#4f46e5", "#3730a3", "#1e1b4b"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "coahd_unaffordability_millions",
+      "theme_id": "healthy_diet_affordability",
+      "official_code": "7006",
+      "sdg_code": null,
+      "source_id": "faostat_cahd",
+      "source_domain": "CAHD",
+      "source_item_code": "7006",
+      "source_element_code": "6132",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Number of people unable to afford a healthy diet (NUA)",
+        "fr": "Nombre de personnes ne pouvant s'offrir une alimentation saine"
+      },
+      "short_label": {
+        "en": "People unable to afford healthy diet",
+        "fr": "Personnes sans accès économique"
+      },
+      "short_definition": {
+        "en": "Published estimated number of people unable to afford a healthy diet, in millions.",
+        "fr": "Nombre estimé de personnes ne pouvant accéder économiquement à une alimentation saine, en millions."
+      },
+      "full_definition": {
+        "en": "Direct FAOSTAT CoAHD published headcount in millions aligned with PUA and the July 2026 SOFI release.",
+        "fr": "Effectif publié directement par FAOSTAT CoAHD en millions, aligné sur l'édition SOFI juillet 2026."
+      },
+      "caveat": {
+        "en": "Not equivalent to the number of undernourished people (PoU).",
+        "fr": "Ne correspond pas au nombre de personnes sous-alimentées (PoU)."
+      },
+      "unit_id": "millions",
+      "unit_label": { "en": "million people", "fr": "millions de personnes" },
+      "population_universe": { "en": "Total population", "fr": "Population totale" },
+      "numerator_desc": "Published NUA headcount (millions)",
+      "denominator_desc": null,
+      "reference_period_type": "annual",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "income_distribution_affordability_model",
+      "value_domain": { "min": 0, "max": null },
+      "decimals": 1,
+      "has_uncertainty": false,
+      "has_censoring": false,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "cobalt_dusk",
+        "breaks": [1, 10, 30, 100, 300],
+        "colors": ["#eef2ff", "#c7d2fe", "#818cf8", "#4f46e5", "#3730a3", "#1e1b4b"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "jme_stunting_u5_pct",
+      "theme_id": "child_nutrition",
+      "official_code": "NT_ANT_HAZ_NE2_MOD",
+      "sdg_code": "2.2.1",
+      "source_id": "unicef_who_wb_jme",
+      "source_domain": "UNICEF_NUTRITION",
+      "source_item_code": "NT_ANT_HAZ_NE2_MOD",
+      "source_element_code": "PCNT",
+      "paired_count_indicator_id": "jme_stunting_u5_millions",
+      "labels": {
+        "en": "Child stunting under 5 years (modelled, SDG 2.2.1)",
+        "fr": "Retard de croissance des enfants < 5 ans (modélisé, ODD 2.2.1)"
+      },
+      "short_label": {
+        "en": "Child stunting (<5y)",
+        "fr": "Retard de croissance (<5 ans)"
+      },
+      "short_definition": {
+        "en": "Percentage of children aged 0–59 months whose height-for-age is more than 2 standard deviations below the WHO Child Growth Standards median.",
+        "fr": "Pourcentage d'enfants de 0 à 59 mois dont la taille-pour-âge est inférieure de plus de 2 écarts-types à la médiane OMS."
+      },
+      "full_definition": {
+        "en": "Official UNICEF/WHO/World Bank Joint Child Malnutrition Estimates (JME) country modelled series with 95% uncertainty intervals. Reflects cumulative chronic undernutrition and repeated infections in early childhood.",
+        "fr": "Estimations conjointes modélisées UNICEF/OMS/Banque mondiale (JME) avec intervalles d'incertitude à 95 %. Reflète la sous-nutrition chronique cumulée."
+      },
+      "caveat": {
+        "en": "Denominator is children under 5 years, NOT total population. Stunting, wasting and overweight are distinct anthropometric outcomes and must never be summed.",
+        "fr": "Le dénominateur est constitué des enfants de moins de 5 ans, et non de la population totale. Ne jamais additionner retard de croissance, émaciation et surpoids."
+      },
+      "unit_id": "pct_u5",
+      "unit_label": { "en": "% of children under 5", "fr": "% des enfants de moins de 5 ans" },
+      "population_universe": { "en": "Children aged 0–59 months", "fr": "Enfants âgés de 0 à 59 mois" },
+      "numerator_desc": "Children under 5 with HAZ < -2 SD",
+      "denominator_desc": "Children aged 0–59 months",
+      "reference_period_type": "annual_modelled",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "jme_modelled_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": false,
+      "official_thresholds": [2.5, 10, 20, 30],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "plum_berry",
+        "breaks": [2.5, 10, 20, 30, 40],
+        "colors": ["#f5f3ff", "#ddd6fe", "#a78bfa", "#7c3aed", "#5b21b6", "#3b0764"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "jme_stunting_u5_millions",
+      "theme_id": "child_nutrition",
+      "official_code": "210250",
+      "sdg_code": "2.2.1",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "210250",
+      "source_element_code": "6132",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Number of stunted children under 5 (modelled)",
+        "fr": "Nombre d'enfants < 5 ans atteints de retard de croissance (modélisé)"
+      },
+      "short_label": {
+        "en": "Stunted children (<5y, M)",
+        "fr": "Enfants retard de croissance (M)"
+      },
+      "short_definition": {
+        "en": "Published estimated number of children under 5 years affected by stunting, in millions (JME via FAOSTAT FS).",
+        "fr": "Nombre estimé d'enfants de moins de 5 ans atteints de retard de croissance, en millions."
+      },
+      "full_definition": {
+        "en": "Published JME-aligned headcount of stunted children under 5 in millions.",
+        "fr": "Effectif modélisé JME d'enfants de moins de 5 ans en retard de croissance (en millions)."
+      },
+      "caveat": {
+        "en": "Applies exclusively to children aged 0–59 months.",
+        "fr": "Concerne exclusivement les enfants de 0 à 59 mois."
+      },
+      "unit_id": "millions_u5",
+      "unit_label": { "en": "million children under 5", "fr": "millions d'enfants < 5 ans" },
+      "population_universe": { "en": "Children aged 0–59 months", "fr": "Enfants âgés de 0 à 59 mois" },
+      "numerator_desc": "Published count of stunted children under 5 (millions)",
+      "denominator_desc": null,
+      "reference_period_type": "annual_modelled",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "jme_modelled_estimate",
+      "value_domain": { "min": 0, "max": null },
+      "decimals": 2,
+      "has_uncertainty": false,
+      "has_censoring": true,
+      "official_thresholds": [],
+      "ranking_eligible": true,
+      "allowable_transformations": ["absolute_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "plum_berry",
+        "breaks": [0.1, 0.5, 2, 5, 15],
+        "colors": ["#f5f3ff", "#ddd6fe", "#a78bfa", "#7c3aed", "#5b21b6", "#3b0764"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "jme_wasting_u5_pct",
+      "theme_id": "child_nutrition",
+      "official_code": "NT_ANT_WHZ_NE2",
+      "sdg_code": "2.2.2",
+      "source_id": "unicef_who_wb_jme",
+      "source_domain": "UNICEF_NUTRITION",
+      "source_item_code": "NT_ANT_WHZ_NE2",
+      "source_element_code": "PCNT",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Child wasting under 5 years (survey estimates, SDG 2.2.2)",
+        "fr": "Émaciation des enfants < 5 ans (enquêtes, ODD 2.2.2)"
+      },
+      "short_label": {
+        "en": "Child wasting (<5y, survey)",
+        "fr": "Émaciation (<5 ans, enquête)"
+      },
+      "short_definition": {
+        "en": "Percentage of children aged 0–59 months whose weight-for-height is more than 2 standard deviations below the WHO median (national surveys).",
+        "fr": "Pourcentage d'enfants de 0 à 59 mois dont le poids-pour-taille est inférieur de plus de 2 écarts-types à la médiane OMS (enquêtes nationales)."
+      },
+      "full_definition": {
+        "en": "Official UNICEF/WHO/World Bank JME primary survey observations. Wasting reflects acute undernutrition and fluctuates seasonally; therefore JME does not publish modelled annual country trends. Always check exact survey year and source.",
+        "fr": "Observations d'enquêtes nationales issues de la base JME UNICEF/OMS/Banque mondiale. L'émaciation varie de manière saisonnière ; aucune série annuelle nationale n'est interpolée."
+      },
+      "caveat": {
+        "en": "Survey-based (sparse years; do NOT interpolate annual trends). Cross-country views in a single calendar year cover only countries surveyed that year; latest-available mode mixes survey years (always shown). Keep separate from IPC acute food insecurity.",
+        "fr": "Données d'enquêtes ponctuelles (ne pas interpoler de tendance annuelle). Vérifier l'année exacte d'enquête. Distinct de l'insécurité alimentaire aiguë IPC."
+      },
+      "unit_id": "pct_u5",
+      "unit_label": { "en": "% of children under 5", "fr": "% des enfants de moins de 5 ans" },
+      "population_universe": { "en": "Children aged 0–59 months", "fr": "Enfants âgés de 0 à 59 mois" },
+      "numerator_desc": "Children under 5 with WHZ < -2 SD",
+      "denominator_desc": "Children aged 0–59 months",
+      "reference_period_type": "survey_year",
+      "geographic_grain": "country",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "national_survey_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": false,
+      "official_thresholds": [2.5, 5, 10, 15],
+      "ranking_eligible": false,
+      "allowable_transformations": [],
+      "aggregation_policy": "do_not_aggregate_sparse_surveys",
+      "map_style": {
+        "palette_id": "rose_clay",
+        "breaks": [2.5, 5, 10, 15, 20],
+        "colors": ["#fff1f2", "#fecdd3", "#fb7185", "#e11d48", "#9f1239", "#4c0519"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "jme_overweight_u5_pct",
+      "theme_id": "child_nutrition",
+      "official_code": "NT_ANT_WHZ_PO2_MOD",
+      "sdg_code": "2.2.2",
+      "source_id": "unicef_who_wb_jme",
+      "source_domain": "UNICEF_NUTRITION",
+      "source_item_code": "NT_ANT_WHZ_PO2_MOD",
+      "source_element_code": "PCNT",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Child overweight under 5 years (modelled, SDG 2.2.2)",
+        "fr": "Surpoids des enfants < 5 ans (modélisé, ODD 2.2.2)"
+      },
+      "short_label": {
+        "en": "Child overweight (<5y)",
+        "fr": "Surpoids infantile (<5 ans)"
+      },
+      "short_definition": {
+        "en": "Percentage of children aged 0–59 months whose weight-for-height is more than 2 standard deviations above the WHO median (JME modelled estimates).",
+        "fr": "Pourcentage d'enfants de 0 à 59 mois dont le poids-pour-taille est supérieur de plus de 2 écarts-types à la médiane OMS (estimations modélisées JME)."
+      },
+      "full_definition": {
+        "en": "Official UNICEF/WHO/World Bank JME country and regional modelled series with 95% uncertainty intervals, capturing the double burden of malnutrition alongside stunting.",
+        "fr": "Séries modélisées JME UNICEF/OMS/Banque mondiale avec intervalles d'incertitude à 95 %, illustrant le double fardeau de la malnutrition."
+      },
+      "caveat": {
+        "en": "Denominator is children under 5 years. Overweight can coexist with stunting within the same country or community; never sum anthropometric prevalences.",
+        "fr": "Dénominateur : enfants de moins de 5 ans. Peut coexister avec le retard de croissance ; ne jamais additionner les prévalences."
+      },
+      "unit_id": "pct_u5",
+      "unit_label": { "en": "% of children under 5", "fr": "% des enfants de moins de 5 ans" },
+      "population_universe": { "en": "Children aged 0–59 months", "fr": "Enfants âgés de 0 à 59 mois" },
+      "numerator_desc": "Children under 5 with WHZ > +2 SD",
+      "denominator_desc": "Children aged 0–59 months",
+      "reference_period_type": "annual_modelled",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "jme_modelled_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": true,
+      "has_censoring": false,
+      "official_thresholds": [2.5, 5, 10, 15],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change", "relative_change_valid_baseline"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "sage_teal",
+        "breaks": [2.5, 5, 10, 15, 20],
+        "colors": ["#ecfdf5", "#a7f3d0", "#34d399", "#059669", "#065f46", "#022c22"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "des_adequacy_3yr_pct",
+      "theme_id": "food_availability_context",
+      "official_code": "21010",
+      "sdg_code": null,
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "21010",
+      "source_element_code": "6121",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Average dietary energy supply adequacy (3-year average)",
+        "fr": "Adéquation moyenne des apports énergétiques alimentaires (moyenne triennale)"
+      },
+      "short_label": {
+        "en": "Dietary energy adequacy",
+        "fr": "Adéquation énergétique"
+      },
+      "short_definition": {
+        "en": "Apparent dietary energy supply as a percentage of the Average Dietary Energy Requirement (ADER), 3-year average.",
+        "fr": "Disponibilité énergétique alimentaire apparente en pourcentage du besoin énergétique moyen (moyenne sur 3 ans)."
+      },
+      "full_definition": {
+        "en": "Contextual food availability indicator derived from Food Balance Sheets. Values above 100% indicate aggregate national food supply exceeds average energy requirements, yet hunger can still persist due to inequality in access.",
+        "fr": "Indicateur contextuel de disponibilité alimentaire. Des valeurs > 100 % n'excluent pas la faim en raison des inégalités d'accès."
+      },
+      "caveat": {
+        "en": "Apparent food availability at national level, NOT observed individual consumption. Sufficient national supply does not guarantee absence of undernourishment.",
+        "fr": "Disponibilité apparente au niveau national, et non consommation individuelle observée. Une offre suffisante n'exclut pas la sous-alimentation."
+      },
+      "unit_id": "pct_ader",
+      "unit_label": { "en": "% of ADER", "fr": "% du BEAM moyen" },
+      "population_universe": { "en": "Total national food supply", "fr": "Disponibilité alimentaire nationale totale" },
+      "numerator_desc": "Dietary energy supply (kcal/cap/day)",
+      "denominator_desc": "Average Dietary Energy Requirement (kcal/cap/day)",
+      "reference_period_type": "3-year average",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "food_balance_sheet_ratio",
+      "value_domain": { "min": 50, "max": 200 },
+      "decimals": 0,
+      "has_uncertainty": false,
+      "has_censoring": false,
+      "official_thresholds": [100],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "olive_diverging",
+        "breaks": [95, 105, 115, 125, 140],
+        "colors": ["#991b1b", "#ea580c", "#fbbf24", "#bef264", "#4d7c0f", "#14532d"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    },
+    {
+      "indicator_id": "women_anaemia_15_49_pct",
+      "theme_id": "child_nutrition",
+      "official_code": "21043",
+      "sdg_code": "2.2.3",
+      "source_id": "faostat_fs",
+      "source_domain": "FS",
+      "source_item_code": "21043",
+      "source_element_code": "6121",
+      "paired_count_indicator_id": null,
+      "labels": {
+        "en": "Anaemia in women aged 15–49 years (SDG 2.2.3)",
+        "fr": "Anémie chez les femmes de 15 à 49 ans (ODD 2.2.3)"
+      },
+      "short_label": {
+        "en": "Women's anaemia (15–49y)",
+        "fr": "Anémie femmes (15–49 ans)"
+      },
+      "short_definition": {
+        "en": "Percentage of women of reproductive age (15–49 years) with haemoglobin below WHO thresholds (SDG 2.2.3).",
+        "fr": "Pourcentage de femmes en âge de procréer (15–49 ans) présentant un taux d'hémoglobine inférieur aux seuils OMS (ODD 2.2.3)."
+      },
+      "full_definition": {
+        "en": "WHO Global Health Estimates republished in FAOSTAT Suite of Food Security Indicators (flag X: external organisation). Denominator is women aged 15–49 years.",
+        "fr": "Estimations OMS republiées dans FAOSTAT FS (indicateur X : organisation externe). Dénominateur : femmes âgées de 15 à 49 ans."
+      },
+      "caveat": {
+        "en": "Population universe is women aged 15–49 years, NOT children under 5 or total population.",
+        "fr": "Univers de population : femmes de 15 à 49 ans, et non les enfants de moins de 5 ans ni la population totale."
+      },
+      "unit_id": "pct_wra",
+      "unit_label": { "en": "% of women aged 15–49", "fr": "% des femmes de 15–49 ans" },
+      "population_universe": { "en": "Women of reproductive age (15–49 years)", "fr": "Femmes en âge de procréer (15–49 ans)" },
+      "numerator_desc": "Women aged 15–49 with anaemia",
+      "denominator_desc": "Women aged 15–49 years",
+      "reference_period_type": "annual_modelled",
+      "geographic_grain": "country_and_region",
+      "disaggregation_dimensions": ["total"],
+      "method_type": "who_modelled_estimate",
+      "value_domain": { "min": 0, "max": 100 },
+      "decimals": 1,
+      "has_uncertainty": false,
+      "has_censoring": false,
+      "official_thresholds": [5, 20, 40],
+      "ranking_eligible": true,
+      "allowable_transformations": ["pp_change"],
+      "aggregation_policy": "use_published_regional_global_only",
+      "map_style": {
+        "palette_id": "terracotta_rose",
+        "breaks": [10, 20, 30, 40, 50],
+        "colors": ["#fdf2f8", "#fbcfe8", "#f472b6", "#db2777", "#9d174d", "#500724"],
+        "censored_color": "#dbeafe",
+        "nodata_color": "#e5e7eb"
+      }
+    }
+  ]
+}
