@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "data_mode": "real_authoritative_release",
   "active_release": "v2026.12.01",
-  "published_at": "2026-12-01T16:29:31Z",
+  "published_at": "2026-12-01T21:07:23Z",
   "previous_releases": [
     "v2026.11.29",
     "v2026.11.28"
@@ -1867,7 +1867,7 @@
     "source": "IPC_CH",
     "status": "auth_required",
     "has_token": false,
-    "checked_at": "2026-12-01T16:28:59Z",
+    "checked_at": "2026-12-01T21:04:23Z",
     "official_portal": "https://www.ipcinfo.org/",
     "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
     "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",

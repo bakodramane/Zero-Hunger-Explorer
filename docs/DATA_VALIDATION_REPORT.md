@@ -1,6 +1,6 @@
 # Zero Hunger Explorer — Statistical Data Validation Report
 
-**Validated at:** 2026-12-01T16:29:18Z  
+**Validated at:** 2026-12-01T21:07:19Z  
 **Overall gate status:** `PASS` (13/13 gates passed; 0 blocking failures)  
 **Total canonical observations:** 53,013
 
