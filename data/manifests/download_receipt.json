@@ -1,14 +1,16 @@
 {
-  "downloaded_at": "2026-11-28T22:48:22Z",
+  "downloaded_at": "2026-11-29T00:12:43Z",
   "faostat": {
-    "retrieved_at": "2026-11-28T22:48:18Z",
+    "retrieved_at": "2026-11-29T00:12:41Z",
     "mode": {
       "requested_mode": "auto",
       "effective_mode": "bulk",
       "has_api_token": false,
       "has_api_key": false,
+      "has_login_credentials": false,
       "api_base_url": "https://faostatservices.fao.org/api/v1/"
     },
+    "api_probe": null,
     "domains": {
       "FS": {
         "dataset_name": "Food Security and Nutrition: Suite of Food Security Indicators",
@@ -22,7 +24,8 @@
           "sha256": "dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b",
           "etag": "\"5df73328c3dba1a89531cf8696d14023\"",
           "last_modified": "Mon, 23 Nov 2026 10:39:59 GMT",
-          "cache_hit": false
+          "cache_hit": true,
+          "checked_at": "2026-11-29T00:12:40Z"
         },
         "extracted_files": [
           "Food_Security_Data_E_All_Data_(Normalized).csv",
@@ -44,7 +47,8 @@
           "sha256": "299e15188c24c69a7f5d488ccaee283ef4d99bba995bc6cf095b748134d35fd3",
           "etag": "\"de892696f8ac449d0f0c2af3172a8430\"",
           "last_modified": "Tue, 21 Jul 2026 09:54:45 GMT",
-          "cache_hit": false
+          "cache_hit": true,
+          "checked_at": "2026-11-29T00:12:41Z"
         },
         "extracted_files": [
           "Cost_Affordability_Healthy_Diet_(CoAHD)_E_All_Data_(Normalized).csv",
@@ -67,7 +71,8 @@
           "sha256": "93aeb871c7c698bd04336268e8eed482bd4961621dd5e070c7ba75b288b99ec3",
           "etag": "\"2307bdec5f5a8e7fe29424965215b17f\"",
           "last_modified": "Tue, 20 Oct 2026 17:57:37 GMT",
-          "cache_hit": false
+          "cache_hit": true,
+          "checked_at": "2026-11-29T00:12:41Z"
         },
         "extracted_files": [
           "ConsumerPriceIndices_E_All_Data_(Normalized).csv",
@@ -81,7 +86,7 @@
   },
   "jme": {
     "source": "UNICEF_WHO_WB_JME",
-    "retrieved_at": "2026-11-28T22:48:22Z",
+    "retrieved_at": "2026-11-29T00:12:43Z",
     "indicators": [
       "NT_ANT_HAZ_NE2_MOD",
       "NT_ANT_WHZ_PO2_MOD",
@@ -91,7 +96,7 @@
     "period_range": "2000-2025",
     "download_meta": {
       "url": "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,NUTRITION,1.0/.NT_ANT_HAZ_NE2_MOD+NT_ANT_WHZ_PO2_MOD+NT_ANT_WHZ_NE2+NT_ANT_WHZ_NE3._T._T._T._T._T._T.?format=csv&startPeriod=2000&endPeriod=2025",
-      "retrieved_at": "2026-11-28T22:48:22Z",
+      "retrieved_at": "2026-11-29T00:12:43Z",
       "status_code": 200,
       "bytes": 7029839,
       "sha256": "d39f076aa4c4e23d43189ba5abba3b2653fc9adb875111ee2058df74e9c5bd0d",
@@ -105,7 +110,7 @@
     "source": "IPC_CH",
     "status": "auth_required",
     "has_token": false,
-    "checked_at": "2026-11-28T22:48:22Z",
+    "checked_at": "2026-11-29T00:12:43Z",
     "official_portal": "https://www.ipcinfo.org/",
     "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
     "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",

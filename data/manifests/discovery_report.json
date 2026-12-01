@@ -1,8 +1,8 @@
 {
-  "discovered_at": "2026-11-28T22:48:15Z",
+  "discovered_at": "2026-11-29T00:12:36Z",
   "faostat": {
     "source": "FAOSTAT",
-    "discovered_at": "2026-11-28T22:48:15Z",
+    "discovered_at": "2026-11-29T00:12:37Z",
     "catalog_meta": {
       "url": "https://bulks-faostat.fao.org/production/datasets_E.json",
       "retrieved_at": "2026-11-28T22:48:15Z",
@@ -11,13 +11,15 @@
       "sha256": "57a5318b8ff01f42d9b51f6668ab5138decc49303a52128b9c61885ba33f4719",
       "etag": "W/\"f4e679d1182dfd1108dccea8f0c02330\"",
       "last_modified": "Mon, 23 Nov 2026 17:43:12 GMT",
-      "cache_hit": false
+      "cache_hit": true,
+      "checked_at": "2026-11-29T00:12:37Z"
     },
     "mode": {
       "requested_mode": "auto",
       "effective_mode": "bulk",
       "has_api_token": false,
       "has_api_key": false,
+      "has_login_credentials": false,
       "api_base_url": "https://faostatservices.fao.org/api/v1/"
     },
     "total_catalog_datasets": 69,
@@ -54,7 +56,7 @@
   },
   "jme": {
     "source": "UNICEF_WHO_WB_JME",
-    "discovered_at": "2026-11-28T22:48:15Z",
+    "discovered_at": "2026-11-29T00:12:37Z",
     "endpoint": "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/data/UNICEF,NUTRITION,1.0/",
     "indicators": [
       "NT_ANT_HAZ_NE2_MOD",
@@ -68,7 +70,7 @@
     "source": "IPC_CH",
     "status": "auth_required",
     "has_token": false,
-    "checked_at": "2026-11-28T22:48:15Z",
+    "checked_at": "2026-11-29T00:12:37Z",
     "official_portal": "https://www.ipcinfo.org/",
     "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
     "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",
