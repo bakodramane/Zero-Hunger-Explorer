@@ -15,7 +15,7 @@
       "restrictions": "Attribution required; non-commercial / share-alike terms apply under FAO Open Data Policy; no official FAO endorsement implied.",
       "update_cadence": "annual_sofi_cycle_and_periodic_revisions",
       "release_identifier": "2026-11-23",
-      "retrieval_timestamp": "2026-12-01T16:28:59Z",
+      "retrieval_timestamp": "2026-12-01T21:04:23Z",
       "coverage": "Global, UN/FAO regions, and ~204 countries and territories (2000 to 2023-2025 / 2025)",
       "contact": "faostat@fao.org",
       "validation_status": "validated_in_release"
@@ -35,7 +35,7 @@
       "restrictions": "Attribution required; preserve release vintage and PPP reference basis; do not mix PPP international dollars with LCU.",
       "update_cadence": "annual_sofi_cycle",
       "release_identifier": "7S2026 (July 2026 SOFI report)",
-      "retrieval_timestamp": "2026-12-01T16:28:59Z",
+      "retrieval_timestamp": "2026-12-01T21:04:23Z",
       "coverage": "Global, regions, and ~170+ countries (2017–2025)",
       "contact": "faostat@fao.org",
       "validation_status": "validated_in_release"
@@ -54,7 +54,7 @@
       "restrictions": "Attribution required; distinguish modelled estimates (stunting, overweight) from country survey estimates (wasting, severe wasting); retain uncertainty intervals.",
       "update_cadence": "annual_jme_release",
       "release_identifier": "JME_SDMX_2025_2026",
-      "retrieval_timestamp": "2026-12-01T16:28:59Z",
+      "retrieval_timestamp": "2026-12-01T21:04:23Z",
       "coverage": "Global, UN/UNICEF/WHO regions, and ~160+ countries (children under 5 years)",
       "contact": "data@unicef.org",
       "validation_status": "validated_in_release"
@@ -74,7 +74,7 @@
       "restrictions": "Attribution required; national Food CPI is an index (base 2015=100), not a domestic market price level in currency.",
       "update_cadence": "monthly_quarterly",
       "release_identifier": "2026-10-20",
-      "retrieval_timestamp": "2026-12-01T16:28:59Z",
+      "retrieval_timestamp": "2026-12-01T21:04:23Z",
       "coverage": "200+ countries and territories, monthly food price inflation and index",
       "contact": "faostat@fao.org",
       "validation_status": "validated_in_release"
@@ -122,7 +122,7 @@
     "source": "IPC_CH",
     "status": "auth_required",
     "has_token": false,
-    "checked_at": "2026-12-01T16:28:59Z",
+    "checked_at": "2026-12-01T21:04:23Z",
     "official_portal": "https://www.ipcinfo.org/",
     "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
     "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",
