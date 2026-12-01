@@ -1,9 +1,10 @@
 {
   "schema_version": "1.0.0",
   "data_mode": "real_authoritative_release",
-  "active_release": "v2026.11.29",
-  "published_at": "2026-11-29T00:13:18Z",
+  "active_release": "v2026.12.01",
+  "published_at": "2026-12-01T16:29:31Z",
   "previous_releases": [
+    "v2026.11.29",
     "v2026.11.28"
   ],
   "disclaimer": "Independent open-source proof of concept using official FAOSTAT and UNICEF/WHO/World Bank JME public data. Not an official FAO, UN, UNICEF, WHO, or IPC product.",
@@ -1375,7 +1376,7 @@
   ],
   "indicator_assets": {
     "pou_3yr_pct": {
-      "path": "releases/v2026.11.29/indicators/pou_3yr_pct.json",
+      "path": "releases/v2026.12.01/indicators/pou_3yr_pct.json",
       "periods": [
         "2000-2002",
         "2001-2003",
@@ -1408,7 +1409,7 @@
       "release_id": "2026-11-23"
     },
     "pou_3yr_millions": {
-      "path": "releases/v2026.11.29/indicators/pou_3yr_millions.json",
+      "path": "releases/v2026.12.01/indicators/pou_3yr_millions.json",
       "periods": [
         "2000-2002",
         "2001-2003",
@@ -1441,7 +1442,7 @@
       "release_id": "2026-11-23"
     },
     "fies_mod_sev_3yr_pct": {
-      "path": "releases/v2026.11.29/indicators/fies_mod_sev_3yr_pct.json",
+      "path": "releases/v2026.12.01/indicators/fies_mod_sev_3yr_pct.json",
       "periods": [
         "2014-2016",
         "2015-2017",
@@ -1460,7 +1461,7 @@
       "release_id": "2026-11-23"
     },
     "fies_mod_sev_3yr_millions": {
-      "path": "releases/v2026.11.29/indicators/fies_mod_sev_3yr_millions.json",
+      "path": "releases/v2026.12.01/indicators/fies_mod_sev_3yr_millions.json",
       "periods": [
         "2014-2016",
         "2015-2017",
@@ -1479,7 +1480,7 @@
       "release_id": "2026-11-23"
     },
     "fies_sev_3yr_pct": {
-      "path": "releases/v2026.11.29/indicators/fies_sev_3yr_pct.json",
+      "path": "releases/v2026.12.01/indicators/fies_sev_3yr_pct.json",
       "periods": [
         "2014-2016",
         "2015-2017",
@@ -1498,7 +1499,7 @@
       "release_id": "2026-11-23"
     },
     "fies_sev_3yr_millions": {
-      "path": "releases/v2026.11.29/indicators/fies_sev_3yr_millions.json",
+      "path": "releases/v2026.12.01/indicators/fies_sev_3yr_millions.json",
       "periods": [
         "2014-2016",
         "2015-2017",
@@ -1517,7 +1518,7 @@
       "release_id": "2026-11-23"
     },
     "coahd_cost_ppp": {
-      "path": "releases/v2026.11.29/indicators/coahd_cost_ppp.json",
+      "path": "releases/v2026.12.01/indicators/coahd_cost_ppp.json",
       "periods": [
         "2017",
         "2018",
@@ -1535,7 +1536,7 @@
       "release_id": "7S2026 (July 2026 (SOFI report))"
     },
     "coahd_unaffordability_pct": {
-      "path": "releases/v2026.11.29/indicators/coahd_unaffordability_pct.json",
+      "path": "releases/v2026.12.01/indicators/coahd_unaffordability_pct.json",
       "periods": [
         "2017",
         "2018",
@@ -1553,7 +1554,7 @@
       "release_id": "7S2026 (July 2026 (SOFI report))"
     },
     "coahd_unaffordability_millions": {
-      "path": "releases/v2026.11.29/indicators/coahd_unaffordability_millions.json",
+      "path": "releases/v2026.12.01/indicators/coahd_unaffordability_millions.json",
       "periods": [
         "2017",
         "2018",
@@ -1571,7 +1572,7 @@
       "release_id": "7S2026 (July 2026 (SOFI report))"
     },
     "jme_stunting_u5_pct": {
-      "path": "releases/v2026.11.29/indicators/jme_stunting_u5_pct.json",
+      "path": "releases/v2026.12.01/indicators/jme_stunting_u5_pct.json",
       "periods": [
         "2000",
         "2001",
@@ -1605,7 +1606,7 @@
       "release_id": "JME_SDMX_2025_2026"
     },
     "jme_stunting_u5_millions": {
-      "path": "releases/v2026.11.29/indicators/jme_stunting_u5_millions.json",
+      "path": "releases/v2026.12.01/indicators/jme_stunting_u5_millions.json",
       "periods": [
         "2000",
         "2001",
@@ -1639,7 +1640,7 @@
       "release_id": "2026-11-23"
     },
     "jme_wasting_u5_pct": {
-      "path": "releases/v2026.11.29/indicators/jme_wasting_u5_pct.json",
+      "path": "releases/v2026.12.01/indicators/jme_wasting_u5_pct.json",
       "periods": [
         "2000",
         "2000-05",
@@ -1750,7 +1751,7 @@
       "release_id": "JME_SDMX_2025_2026"
     },
     "jme_overweight_u5_pct": {
-      "path": "releases/v2026.11.29/indicators/jme_overweight_u5_pct.json",
+      "path": "releases/v2026.12.01/indicators/jme_overweight_u5_pct.json",
       "periods": [
         "2000",
         "2001",
@@ -1784,7 +1785,7 @@
       "release_id": "JME_SDMX_2025_2026"
     },
     "des_adequacy_3yr_pct": {
-      "path": "releases/v2026.11.29/indicators/des_adequacy_3yr_pct.json",
+      "path": "releases/v2026.12.01/indicators/des_adequacy_3yr_pct.json",
       "periods": [
         "2000-2002",
         "2001-2003",
@@ -1817,7 +1818,7 @@
       "release_id": "2026-11-23"
     },
     "women_anaemia_15_49_pct": {
-      "path": "releases/v2026.11.29/indicators/women_anaemia_15_49_pct.json",
+      "path": "releases/v2026.12.01/indicators/women_anaemia_15_49_pct.json",
       "periods": [
         "2000",
         "2001",
@@ -1851,22 +1852,22 @@
     }
   },
   "assets": {
-    "geographies": "releases/v2026.11.29/geographies.json",
-    "headlines": "releases/v2026.11.29/headlines.json",
-    "stories_data": "releases/v2026.11.29/stories_data.json",
-    "sources": "releases/v2026.11.29/sources_snapshot.json",
-    "validation": "releases/v2026.11.29/validation_summary.json",
-    "coahd_food_groups": "releases/v2026.11.29/supplements/coahd_food_groups.json",
-    "fies_disagg": "releases/v2026.11.29/supplements/fies_disagg.json",
-    "food_cpi": "releases/v2026.11.29/supplements/food_cpi.json",
-    "context_extra": "releases/v2026.11.29/supplements/context_extra.json",
+    "geographies": "releases/v2026.12.01/geographies.json",
+    "headlines": "releases/v2026.12.01/headlines.json",
+    "stories_data": "releases/v2026.12.01/stories_data.json",
+    "sources": "releases/v2026.12.01/sources_snapshot.json",
+    "validation": "releases/v2026.12.01/validation_summary.json",
+    "coahd_food_groups": "releases/v2026.12.01/supplements/coahd_food_groups.json",
+    "fies_disagg": "releases/v2026.12.01/supplements/fies_disagg.json",
+    "food_cpi": "releases/v2026.12.01/supplements/food_cpi.json",
+    "context_extra": "releases/v2026.12.01/supplements/context_extra.json",
     "world_map": "maps/world-110m.geojson"
   },
   "ipc_status": {
     "source": "IPC_CH",
     "status": "auth_required",
     "has_token": false,
-    "checked_at": "2026-11-29T00:12:43Z",
+    "checked_at": "2026-12-01T16:28:59Z",
     "official_portal": "https://www.ipcinfo.org/",
     "api_docs": "https://www.ipcinfo.org/ipc-country-analysis/api",
     "methodology": "https://www.ipcinfo.org/ipc-manual-interactive/",
