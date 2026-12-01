@@ -48,14 +48,29 @@ interface HoverState {
   y: number;
 }
 
+let webglAvailableCache: boolean | null = null;
+
+/**
+ * Probe WebGL support once per page and release the probe context immediately.
+ * Browsers cap live WebGL contexts (~16 in Chromium) and drop the OLDEST one when
+ * the cap is exceeded — which is the map's own context. Probing on every render
+ * (e.g. on every hover mousemove) therefore made the map vanish intermittently.
+ */
 function isWebGLAvailable(): boolean {
+  if (webglAvailableCache !== null) return webglAvailableCache;
   try {
     const canvas = document.createElement('canvas');
-    return Boolean(window.WebGLRenderingContext && (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')));
+    const gl = (canvas.getContext('webgl') || canvas.getContext('experimental-webgl')) as WebGLRenderingContext | null;
+    webglAvailableCache = Boolean(window.WebGLRenderingContext && gl);
+    gl?.getExtension('WEBGL_lose_context')?.loseContext();
   } catch {
-    return false;
+    webglAvailableCache = false;
   }
+  return webglAvailableCache;
 }
+
+/** If a lost WebGL context is not restored within this window, rebuild the map. */
+const CONTEXT_RESTORE_GRACE_MS = 1500;
 
 /** Equirectangular lightweight projection for Low-Bandwidth / No-WebGL SVG Atlas */
 function projectLonLat(lon: number, lat: number, width: number, height: number): [number, number] {
@@ -115,6 +130,9 @@ export function AtlasMap({
   const [hover, setHover] = useState<HoverState | null>(null);
   const [webglFailed, setWebglFailed] = useState(false);
   const [svgZoom, setSvgZoom] = useState(1);
+  // Incremented to rebuild the map after an unrecovered WebGL context loss.
+  const [mapEpoch, setMapEpoch] = useState(0);
+  const lastViewRef = useRef<{ center: maplibregl.LngLatLike; zoom: number } | null>(null);
 
   const useSvg = lowBandwidth || webglFailed || !isWebGLAvailable();
 
@@ -201,8 +219,8 @@ export function AtlasMap({
             },
           ],
         },
-        center: [12, 16],
-        zoom: compact ? 0.9 : 1.45,
+        center: lastViewRef.current?.center ?? [12, 16],
+        zoom: lastViewRef.current?.zoom ?? (compact ? 0.9 : 1.45),
         minZoom: 0.7,
         maxZoom: 7,
         renderWorldCopies: false,
@@ -214,11 +232,26 @@ export function AtlasMap({
     }
 
     mapRef.current = map;
+    lastViewRef.current = null; // the saved view applies to one rebuild only
 
     map.on('error', (e) => {
       // Surface MapLibre errors (worker, source, style) instead of failing silently.
       console.error('[AtlasMap] MapLibre error:', e.error ?? e);
     });
+
+    // MapLibre redraws by itself when a lost context is restored. If the browser
+    // discarded the context for good (e.g. GPU reset, too many contexts), rebuild.
+    let restoreTimer: ReturnType<typeof setTimeout> | undefined;
+    map.on('webglcontextlost', () => {
+      console.warn('[AtlasMap] WebGL context lost; waiting for restore.');
+      clearTimeout(restoreTimer);
+      restoreTimer = setTimeout(() => {
+        console.warn('[AtlasMap] WebGL context not restored; rebuilding map.');
+        lastViewRef.current = { center: map.getCenter(), zoom: map.getZoom() };
+        setMapEpoch((n) => n + 1);
+      }, CONTEXT_RESTORE_GRACE_MS);
+    });
+    map.on('webglcontextrestored', () => clearTimeout(restoreTimer));
 
     map.on('load', () => {
       map.addSource('countries', {
@@ -295,12 +328,13 @@ export function AtlasMap({
     });
 
     return () => {
+      clearTimeout(restoreTimer);
       setMapReady(false);
       map.remove();
       mapRef.current = null;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [useSvg, compact]);
+  }, [useSvg, compact, mapEpoch]);
 
   // Update GeoJSON sources smoothly whenever indicator/period/selection changes or map finishes loading
   useEffect(() => {
