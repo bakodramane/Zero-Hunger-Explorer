@@ -1,6 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as maplibregl from 'maplibre-gl';
 import 'maplibre-gl/dist/maplibre-gl.css';
+// MapLibre v6 resolves its Web Worker relative to its own module URL
+// (`./maplibre-gl-worker.mjs`). Vite's dep optimizer (dev) and Rollup chunking
+// (build) both relocate the main bundle without the worker, so GeoJSON sources
+// never load and the map stays blank. Import the worker as an emitted asset URL
+// and register it explicitly so it resolves in both dev and production.
+import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { Maximize2, Minus, Plus, RotateCcw } from 'lucide-react';
 import type {
   CompactObs,
@@ -17,6 +23,8 @@ import {
   getGeoName,
 } from '../utils/formatters';
 import { t } from '../locales/translations';
+
+maplibregl.setWorkerUrl(maplibreWorkerUrl);
 
 interface AtlasMapProps {
   worldGeoJson: GeoJSON.FeatureCollection | null;
@@ -207,8 +215,9 @@ export function AtlasMap({
 
     mapRef.current = map;
 
-    map.on('error', () => {
-      // Only fall back if canvas fails catastrophically
+    map.on('error', (e) => {
+      // Surface MapLibre errors (worker, source, style) instead of failing silently.
+      console.error('[AtlasMap] MapLibre error:', e.error ?? e);
     });
 
     map.on('load', () => {
