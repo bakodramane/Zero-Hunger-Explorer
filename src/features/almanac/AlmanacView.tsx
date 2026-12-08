@@ -28,6 +28,14 @@ export function AlmanacView({ manifest, locale }: AlmanacViewProps) {
         </div>
       </header>
 
+      <section className="card-surface almanac-card" aria-labelledby="about-project">
+        <h2 id="about-project">{locale === 'fr' ? 'À propos du projet' : 'About the project'}</h2>
+        <p>{locale === 'fr'
+          ? 'Développé par Dramane Bako, Zero Hunger Explorer est un atlas indépendant et open source consacré à la faim, à l’insécurité alimentaire, au coût et à l’accessibilité économique d’une alimentation saine et à la nutrition. Il facilite l’exploration des statistiques de FAOSTAT et des estimations conjointes de la malnutrition infantile, avec leurs périodes, sources et limites méthodologiques. Il ne constitue pas un système opérationnel d’alerte précoce et ne bénéficie d’aucune approbation institutionnelle.'
+          : 'Developed by Dramane Bako, Zero Hunger Explorer is an independent open-source atlas of hunger, food insecurity, healthy-diet affordability and nutrition. It makes FAOSTAT statistics and joint child malnutrition estimates easier to explore while preserving reference periods, sources and methodological limitations. It is not an operational early-warning system and has no institutional endorsement.'}</p>
+        <p><a href="https://github.com/bakodramane/Zero-Hunger-Explorer" target="_blank" rel="noopener noreferrer">{locale === 'fr' ? 'Code source et documentation' : 'Source code and documentation'}</a> · <a href="https://bakodramane.github.io/" target="_blank" rel="noopener noreferrer">{locale === 'fr' ? 'Profil du développeur' : 'Developer portfolio'}</a></p>
+      </section>
+
       <div className="almanac-tabs" role="tablist">
         <button type="button" role="tab" aria-selected={tab === 'indicators'} className={`pill-btn ${tab === 'indicators' ? 'active' : ''}`} onClick={() => setTab('indicators')}>
           {locale === 'fr' ? 'Registre des indicateurs' : 'Indicator Registry'} ({manifest.indicators.length})
