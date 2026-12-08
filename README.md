@@ -4,9 +4,13 @@
 
 > **Independent Open-Source Proof of Concept:** Zero Hunger Explorer is an independent open-source project licensed under Apache-2.0. It is **not** an official FAO, UN, UNICEF, WHO, WFP or IPC product, does not claim institutional endorsement, and is **not** an operational famine early-warning system. Official estimates should always be verified at their originating portals linked throughout the application.
 
+**[Explore the live atlas](https://bakodramane.github.io/Zero-Hunger-Explorer/)** · [Developer portfolio](https://bakodramane.github.io/) · [Methodology](docs/METHODOLOGY.md)
+
+Developed by Dramane Bako as an independent open-source dissemination project for statisticians, researchers, educators and policy analysts. The atlas supports exploration of SDG 2 indicators and illustrates approaches that national statistical offices and ministries could adapt to their own approved statistics.
+
 ## Mission
 
-Zero Hunger Explorer demonstrates how authoritative public statistics on hunger, food insecurity, healthy-diet affordability, and child nutrition can be transformed into an engaging, statistically defensible, map-first atlas — while serving as a reusable, static-deployable foundation for **FAO-assisted national food security and nutrition observatories** maintained by National Statistical Offices (NSOs) and ministries.
+Zero Hunger Explorer demonstrates how authoritative public statistics on hunger, food insecurity, healthy-diet affordability, and child nutrition can be transformed into an engaging, statistically defensible, map-first atlas — while serving as a reusable, static-deployable foundation for **national food security and nutrition observatories** maintained by National Statistical Offices (NSOs) and ministries.
 
 ## Key Capabilities (MVP Release `v2026.11.28`)
 
